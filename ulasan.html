@@ -1,199 +1,583 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ulasan — Ruang Teduh</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ulasan — Ruang Teduh Cafe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header class="kepala">
-    <div class="kepala-dalam">
-      <div class="logo-area">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuDacwYOTFs6bC1JK8k3e0_jRQylczqCTAG6w4rnpbW14CV2ctlEw0Z1VK9berqk79Ntcbg6v01HcPem66A9mhzauqv-FY7tyzmWneZacUWZn0BH2uu1KMVZ1hO9uMGyGfQ1bcq2dwxnVq_vXC70OaL5-9S3OeDYjWNAdnvZazM-s2WKSKz9hA2sQyfTQjJQacMhjkTlwjRtn4T59WJwxp-Gtq3pBB5buIdqeCacbb1Q" alt="Logo Ruang Teduh" class="logo-gambar">
-        <div class="logo-teks"><span class="logo-nama">Ruang Teduh</span><span class="logo-tagline">Kopi & Ruang Temu • Jogja</span></div>
+<header class="header">
+    <div class="header-isi">
+      <div class="merek">
+        <img class="merek-logo" src="https://lh3.googleusercontent.com/aida/ALJJyrCuDacwYOTFs6bC1JK8k3e0_jRQylczqCTAG6w4rnpbW14CV2ctlEw0Z1VK9berqk79Ntcbg6v01HcPem66A9mhzauqv-FY7tyzmWneZacUWZn0BH2uu1KMVZ1hO9uMGyGfQ1bcq2dwxnVq_vXC70OaL5-9S3OeDYjWNAdnvZazM-s2WKSKz9hA2sQyfTQjJQacMhjkTlwjRtn4T59WJwxp-Gtq3pBB5buIdqeCacbb1Q" alt="Logo Ruang Teduh Cafe">
+        <div class="merek-teks">
+          <span class="merek-nama judul-kecil">Ruang Teduh</span>
+          <span class="merek-slogan teks-atas">Kopi &amp; Ruang Temu • Jogja</span>
+        </div>
       </div>
-      <nav class="navigasi-utama">
-        <a href="home.html" class="tautan-nav">Home</a>
-        <a href="menu.html" class="tautan-nav">Menu</a>
-        <a href="membership.html" class="tautan-nav">Membership</a>
-        <a href="events.html" class="tautan-nav">Events</a>
-        <a href="ulasan.html" class="tautan-nav aktif">Ulasan</a>
+
+      <nav class="navigasi">
+        <a class="navigasi-tautan" href="index.html">Home</a>
+        <a class="navigasi-tautan" href="menu.html">Menu</a>
+        <a class="navigasi-tautan" href="membership.html">Membership</a>
+        <a class="navigasi-tautan" href="events.html">Events</a>
+        <a class="navigasi-tautan aktif" href="ulasan.html" aria-current="page">Ulasan</a>
       </nav>
-      <div class="area-kanan-kepala">
-        <div class="info-jam"><span class="overline">Buka Setiap Hari</span><span class="label">08:00 – 23:00 WIB</span></div>
-        <a href="#" class="tombol tombol-utama">Pesan Meja / Order</a>
-        <div class="avatar-pengguna"><span class="material-symbols-outlined" style="font-size:18px;">person</span></div>
+
+      <div class="header-aksi">
+        <div class="jam-buka">
+          <span class="jam-buka-label teks-atas">Buka Setiap Hari</span>
+          <span class="jam-buka-waktu label-sedang">08:00 – 23:00 WIB</span>
+        </div>
+        <a class="tombol tombol-utama tombol-sedang tombol-pesan" href="#">Pesan Meja / Order</a>
+        <div class="avatar-pengguna">
+          <span class="material-symbols-outlined ikon-18">person</span>
+        </div>
       </div>
     </div>
   </header>
 
-  <main class="utama">
-    <section class="bagian-header-ulasan">
-      <div class="header-ulasan-kiri">
-        <span class="overline">Suara Sahabat Ruang Teduh</span>
-        <h1>Apa Kata Mereka?</h1>
-        <p>Cerita hangat dari sahabat dan pengunjung setiap yang menjadikan Ruang Teduh sebagai rumah kedua mereka di sudut Yogyakarta.</p>
-      </div>
-      <div class="kotak-rating">
-        <div>
-          <div class="angka-rating">4.9</div>
-          <div class="bintang-rating"><span class="material-symbols-outlined" style="font-size:16px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:16px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:16px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:16px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:16px;font-variation-settings:'FILL' 1;">star</span></div>
-          <div class="teks-kecil">635+ Ulasan Positif</div>
-        </div>
-        <div>
-          <div class="material-symbols-outlined" style="font-size:32px;color:var(--warna-secondary);">verified</div>
-          <div class="teks-kecil" style="margin-top:0.25rem;"><strong>100% Suasana Nyaman</strong><br>Kenyamanan WFC & Senja</div>
-        </div>
-      </div>
-    </section>
+<main class="utama">
+<div class="isi-halaman">
 
-    <section class="filter-ulasan">
-      <button class="pil-ulasan aktif">Semua (19)</button>
-      <button class="pil-ulasan">Suasana & Ketenangan</button>
-      <button class="pil-ulasan">Kumpul & Ngobrol</button>
-      <button class="pil-ulasan">Kopi & Menu</button>
-    </section>
-
-    <section class="bagian-grid-ulasan">
-      <div class="grid-ulasan">
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">N</div><div class="info-ulasan"><div class="nama-ulasan">@Nayaraa</div><div class="meta-ulasan">PENGUNJUNG SETIA</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Tempatnya yang tenang bikin susahnya terasa dan bikin kopi. Cocok banget buat nongkrong santai."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span><span class="tag">Yogyakarta</span></div>
-        </article>
-        <article class="kartu-ulasan sorot">
-          <div class="header-ulasan"><div class="avatar-ulasan" style="background:var(--warna-secondary);color:white;">R</div><div class="info-ulasan"><div class="nama-ulasan">@Roronoa</div><div class="meta-ulasan">FREELANCE WORKER</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Ruang Teduh Cafe selalu bikin betah sama suasana. Suasananya adem, tenang, dan nyaman untuk kerja remote."</p>
-          <div class="footer-ulasan"><span class="tag">Are Coffee Enthusiast</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">A</div><div class="info-ulasan"><div class="nama-ulasan">@Alicia</div><div class="meta-ulasan">FAMILY & CIRCUITS</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Nyaman banget buat quality time bareng teman atau keluarga. Suasananya bikin betah berlama-lama."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">V</div><div class="info-ulasan"><div class="nama-ulasan">@Vanessa</div><div class="meta-ulasan">WFC MOM</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Suasananya benar-benar teduh dan nyaman. Nama cafe-nya tercatat cocok banget dengan vibes tempatnya."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">C</div><div class="info-ulasan"><div class="nama-ulasan">@Christabel</div><div class="meta-ulasan">REFRESHING SEEKER</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Suka banget sama suasana di Ruang Teduh Cafe. Tempat yang pas buat ngopi sambil but refreshing sejenak."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">D</div><div class="info-ulasan"><div class="nama-ulasan">@Dino</div><div class="meta-ulasan">ATHENA SCOUT</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Enak banget buat sambil-sambil aktivitas. Suasananya bikin lebih fokus dan betah."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">P</div><div class="info-ulasan"><div class="nama-ulasan">@Putri</div><div class="meta-ulasan">COFFEE LOVER</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Tempat yang pas buat ngopi sambil ngobrol santai. Suasananya bikin pikiran lebih rileks."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">E</div><div class="info-ulasan"><div class="nama-ulasan">@Elysea</div><div class="meta-ulasan">COFFEE & COVO</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Vibes-nya pas disukai banget! Cozy, tenang, dan cocok buat menikmati kopi sambil ngobrol santai."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">F</div><div class="info-ulasan"><div class="nama-ulasan">@Febriana</div><div class="meta-ulasan">PELANCONG WISATA</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Dari tempat sampai makanan, semuanya terasa nyaman. Pasti bakal balik lagi ke sini!"</p>
-          <div class="footer-ulasan"><span class="tag">Menu Favorit: Berry Danish</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">E</div><div class="info-ulasan"><div class="nama-ulasan">@Edi</div><div class="meta-ulasan">SLOW COFFEE ENTHUSIAST</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Suka dengan suasana cafe yang tenang dan hangat. Tempat yang cocok buat menghabiskan waktu tanpa terburu-buru."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">A</div><div class="info-ulasan"><div class="nama-ulasan">@Almaceria</div><div class="meta-ulasan">PEMBAWA BUKU</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Salah satu tempat yang nyaman buat membaca. Suasananya sangat mendukung untuk fokus baca."</p>
-          <div class="footer-ulasan"><span class="tag">Kunjungan Sore • Samirono</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">B</div><div class="info-ulasan"><div class="nama-ulasan">@BuBuunni</div><div class="meta-ulasan">COFFEE CREATOR</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Tempatnya cozy, suasananya nyaman, dan vibes-nya positif banget. Recommended buat yang cari tempat nongkrong santai!"</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
-        <article class="kartu-ulasan">
-          <div class="header-ulasan"><div class="avatar-ulasan">K</div><div class="info-ulasan"><div class="nama-ulasan">@Kireina</div><div class="meta-ulasan">ME-TIME ROLLING</div></div><div class="bintang-kecil"><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span><span class="material-symbols-outlined" style="font-size:12px;font-variation-settings:'FILL' 1;">star</span></div></div>
-          <p class="teks-ulasan">"Kafenya punya vibes yang adem dan santai. Cocok banget buat me-time atau sekadar menikmati waktu luang."</p>
-          <div class="footer-ulasan"><span class="tag">Terverifikasi</span></div>
-        </article>
+<!-- Banner & ringkasan rating -->
+<section class="ulasan-hero">
+  <div class="ulasan-cahaya kiri"></div>
+  <div class="ulasan-cahaya kanan"></div>
+  <div class="kontainer ulasan-hero-isi">
+    <div class="ulasan-hero-baris">
+      <div class="ulasan-hero-teks">
+        <div class="ulasan-lencana teks-atas"><span class="ulasan-lencana-titik"></span>Suara Sahabat Ruang Teduh</div>
+        <h1 class="judul-besar">Apa Kata Mereka?</h1>
+        <p class="ulasan-pengantar teks-besar">Cerita hangat dari sahabat dan pengunjung setia yang menjadikan Ruang Teduh sebagai rumah kedua mereka di sudut Yogyakarta.</p>
       </div>
-    </section>
-
-    <section class="bagian-form-ulasan">
-      <div class="grid-form-ulasan">
-        <div class="info-berbagi">
-          <span class="overline">Ruang Berbagi</span>
-          <h2>Bagikan Ceritamu di Ruang Teduh</h2>
-          <p>Setiap cerita, kritik, dan kesan yang Anda sampaikan kami akan menginspirasi serta menyemangati ruang ini. Bagikan pengalaman secangkir kopi Anda bersama kami.</p>
-          <div class="ajakan-ig"><span class="material-symbols-outlined" style="font-size:18px;">photo_camera</span><span>Unggah cerita dan foto Anda di Instagram dengan tagar resmi <strong>#RuangTeduh</strong>.</span></div>
-        </div>
-        <form class="kartu-form-ulasan" onsubmit="event.preventDefault();alert('Terima kasih atas ulasan Anda!');">
-          <h3>Tulis Ulasan Anda</h3>
-          <div class="baris-dua-kolom">
-            <div class="grup-input"><label>Nama / Panggilan</label><input type="text" placeholder="misal: Rizky / Sari" required></div>
-            <div class="grup-input"><label>Username Instagram / TikTok</label><input type="text" placeholder="@username_kamu" required></div>
+      <div class="ulasan-ringkasan">
+        <div class="ulasan-skor">
+          <div class="ulasan-skor-angka judul-kecil">4.9</div>
+          <div>
+            <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-18 ikon-isi">star</span><span class="material-symbols-outlined ikon-18 ikon-isi">star</span><span class="material-symbols-outlined ikon-18 ikon-isi">star</span><span class="material-symbols-outlined ikon-18 ikon-isi">star</span><span class="material-symbols-outlined ikon-18 ikon-isi">star</span></div>
+            <p class="ulasan-skor-teks teks-kecil">850+ Ulasan Publik</p>
           </div>
-          <div class="grup-input">
-            <label>Seberapa Berkesan Singgah Anda?</label>
-            <div class="pilihan-bintang" id="bintang-form">
-              <span class="material-symbols-outlined" onclick="setBintang(1)">star</span>
-              <span class="material-symbols-outlined" onclick="setBintang(2)">star</span>
-              <span class="material-symbols-outlined" onclick="setBintang(3)">star</span>
-              <span class="material-symbols-outlined" onclick="setBintang(4)">star</span>
-              <span class="material-symbols-outlined" onclick="setBintang(5)">star</span>
+        </div>
+        <div class="ulasan-sekat"></div>
+        <div class="ulasan-sorot">
+          <span class="ulasan-sorot-judul judul-kartu">100% Suasana Nyaman</span>
+          <span class="ulasan-sorot-teks teks-kecil">Kenyamanan WFC &amp; Santai</span>
+        </div>
+        <div class="ulasan-sekat"></div>
+        <div class="ulasan-komunitas">
+          <div class="ulasan-avatar-tumpuk">
+            <span class="ulasan-avatar-mini avatar-aksen-muda">NR</span>
+            <span class="ulasan-avatar-mini avatar-hijau">RS</span>
+            <span class="ulasan-avatar-mini avatar-krem-tua">EP</span>
+          </div>
+          <span class="ulasan-komunitas-teks teks-kecil">Komunitas Terbuka</span>
+        </div>
+      </div>
+    </div>
+    <div class="ulasan-filter">
+      <span class="ulasan-filter-label label-kecil">Kategori Ulasan:</span>
+      <button class="filter-tombol label-sedang review-filter-btn aktif" id="btn-all" type="button" onclick="filterReviews('all')">Semua Ulasan (18)</button>
+      <button class="filter-tombol label-sedang review-filter-btn" id="btn-suasana" type="button" onclick="filterReviews('suasana')">Suasana &amp; Ketenangan</button>
+      <button class="filter-tombol label-sedang review-filter-btn" id="btn-wfc" type="button" onclick="filterReviews('wfc')">Kumpul &amp; Ngobrol</button>
+      <button class="filter-tombol label-sedang review-filter-btn" id="btn-kopi" type="button" onclick="filterReviews('kopi')">Kopi &amp; Menu</button>
+    </div>
+  </div>
+</section>
+
+<!-- Grid ulasan -->
+<section class="kontainer seksi-padat">
+  <div class="ulasan-grid" id="reviewsGrid">
+    <div class="ulasan-kartu" data-cat="suasana wfc">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-aksen-pucat">N</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Nayarasa</span>
+            <span class="ulasan-peran teks-atas">Pengunjung Setia</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Tempatnya nyaman banget, suasananya tenang dan bikin betah. Cocok buat nongkrong santai.”</p>
+      <div class="ulasan-kartu-akhir teks-kecil">
+        <span class="ulasan-verifikasi"><span class="material-symbols-outlined ikon-14 ulasan-verifikasi-ikon">verified</span> Terverifikasi</span>
+        <span class="ulasan-kota">Yogyakarta</span>
+      </div>
+    </div>
+    <div class="ulasan-kartu gelap" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-aksen">R</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Rarasenja</span>
+            <span class="ulasan-peran teks-atas">Slow Living Seeker</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks kutipan judul-kecil">“Ruang Teduh Cafe sesuai banget sama namanya. Suasananya adem, tenang, dan nyaman untuk melepas penat.”</p>
+      <div class="ulasan-area teks-kecil">
+        <span class="material-symbols-outlined ikon-16">park</span>
+        <span>Area Courtyard Belakang</span>
+      </div>
+    </div>
+    <div class="ulasan-kartu" data-cat="kopi wfc">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-abu">E</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Ekaspura</span>
+            <span class="ulasan-peran teks-atas redup">Food &amp; Hangout</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Kafenya cozy banget! Enak buat ngobrol bareng teman sambil menikmati minuman dan makanan.”</p>
+      <div class="ulasan-tag-daftar"><span class="ulasan-tag label-kecil">Signature Artisan Toast</span><span class="ulasan-tag label-kecil">Manual Brew</span></div>
+    </div>
+    <div class="ulasan-kartu rendah" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-hijau">A</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Alunacerita</span>
+            <span class="ulasan-peran teks-atas">Pembaca Buku</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Salah satu tempat yang nyaman buat menghabiskan waktu. Suasananya santai dan nggak bikin cepat bosan.”</p>
+      <span class="ulasan-catatan label-kecil">Kunjungan sore • Samirono</span>
+    </div>
+    <div class="ulasan-kartu" data-cat="suasana wfc">
+      <div class="ulasan-foto">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHNObK2ob2FpE1z5GWf0PJ1x_FZe9JjWnrQissJQWBXIkpqrYciSeY65iwU7Z5TnXKbeBTv3Po91dG16lw_-Qn_iEkQB5xYTOgSLuHd6D4gdekuE7JvKpZwMTfq7ugEQCfwC8Jm9hqP2e476SJ_dha3qWpfSdM6PihnzaeBk8-FpLO1e7ZGBYtgLJDpJFGUF4BwgJpbjmPvs7xQQ5SSg-tbwRWCkHC8zq56FY9gr6u" alt="A warm wooden coffee shop corner in Yogyakarta with gentle afternoon sunlight streaming through louvered blinds onto a rustic oak table, an iced latte in a glass cup, and minimal green house plants, warm tone interior photography." loading="lazy">
+        <span class="ulasan-foto-lencana label-kecil">Sudut Favorit</span>
+      </div>
+      <div class="ulasan-kartu-kepala rapat">
+        <div class="ulasan-pengulas sempit">
+          <span class="ulasan-nama tebal judul-kartu">@Adora</span>
+          <span class="material-symbols-outlined ikon-16 ulasan-verifikasi-ikon-aksen">verified</span>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Tempatnya aesthetic dan suasananya juga menyenangkan. Cocok buat foto-foto sekaligus nongkrong.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="wfc">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-krem">A</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Alicia</span>
+            <span class="ulasan-peran teks-atas redup">Family &amp; Circles</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Nyaman banget buat quality time bareng teman atau keluarga. Suasananya bikin betah berlama-lama.”</p>
+    </div>
+    <div class="ulasan-kartu rendah" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-aksen-sedang">C</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Christabel</span>
+            <span class="ulasan-peran teks-atas">Refreshing Sejenak</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Suka banget sama suasana di Ruang Teduh Cafe. Tenang, nyaman, dan cocok buat refreshing sejenak.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="kopi wfc">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-abu-tinggi">P</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Putri</span>
+            <span class="ulasan-peran teks-atas redup">Coffee Lover</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Tempat yang pas buat ngopi sambil ngobrol santai. Suasananya bikin pikiran lebih rileks.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="kopi suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-hijau-tua">F</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Febriana</span>
+            <span class="ulasan-peran teks-atas">Pelancong Wisata</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Dari tempat sampai makanannya semuanya terasa nyaman. Pasti bakal mampir lagi kalau ada kesempatan!”</p>
+      <span class="ulasan-rekomendasi label-kecil">• Rekomendasi Menu Pastry</span>
+    </div>
+    <div class="ulasan-kartu rendah" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-krem">K</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Krisna</span>
+            <span class="ulasan-peran teks-atas redup">Me-Time Routine</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Kafenya punya vibes yang adem dan santai. Cocok banget buat me-time atau sekadar menikmati waktu luang.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-abu">M</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Mea</span>
+            <span class="ulasan-peran teks-atas redup">Coffee Explorer</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Tempatnya bersih, nyaman, dan suasananya menyenangkan. Nongkrong di sini jadi nggak terasa waktunya.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="wfc">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-aksen-pucat">R</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Ravena</span>
+            <span class="ulasan-peran teks-atas">Regular Visitor</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Ruang Teduh Cafe jadi salah satu tempat favorit buat nongkrong. Suasananya nyaman dan bikin ingin balik lagi.”</p>
+    </div>
+    <div class="ulasan-kartu sedang" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-gelap">V</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Vanessa</span>
+            <span class="ulasan-peran teks-atas">Warga Jogja</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks serif judul-kecil">“Suasananya benar-benar teduh dan nyaman. Nama cafenya terasa cocok banget dengan vibes tempatnya.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-abu-tinggi">D</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Dino</span>
+            <span class="ulasan-peran teks-atas redup">Afterwork Rest</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Enak banget buat santai setelah aktivitas seharian. Suasananya bikin lebih rileks dan betah.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="kopi wfc">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-aksen-pucat">E</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Elysa</span>
+            <span class="ulasan-peran teks-atas">Coffee &amp; Convo</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Vibes-nya dapet banget! Cozy, tenang, dan cocok buat menikmati kopi sambil ngobrol santai.”</p>
+    </div>
+    <div class="ulasan-kartu rendah" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-hijau">E</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Edi</span>
+            <span class="ulasan-peran teks-atas">Slow Coffee Enthusiast</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Suka dengan suasana kafenya yang tenang dan hangat. Tempat yang cocok buat menghabiskan waktu tanpa terburu-buru.”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="suasana wfc">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-krem-tua">B</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Bubulumi</span>
+            <span class="ulasan-peran teks-atas">Content Creator</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Tempatnya cantik, suasananya nyaman, dan vibes-nya positif banget. Recommended buat yang cari tempat nongkrong santai!”</p>
+    </div>
+    <div class="ulasan-kartu" data-cat="suasana">
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-aksen-pucat">C</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@Cimalaxy</span>
+            <span class="ulasan-peran teks-atas redup">Penikmat Malam</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang"><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span><span class="material-symbols-outlined ikon-16 ikon-isi">star</span></div>
+      </div>
+      <p class="ulasan-teks teks-sedang">“Pengalaman nongkrong di Ruang Teduh Cafe menyenangkan banget. Tempatnya nyaman, suasananya tenang, dan pastinya ingin datang lagi!”</p>
+    </div>
+  </div>
+</section>
+
+<!-- Bagikan ceritamu -->
+<section class="daftar-bungkus">
+  <div class="kontainer">
+    <div class="daftar">
+      <div class="daftar-grid tengah">
+        <div class="daftar-kiri">
+          <div class="daftar-info">
+            <span class="label-bagian teks-atas">Ruang Berbagi</span>
+            <h2 class="daftar-judul judul-sedang">Bagikan Ceritamu di Ruang Teduh</h2>
+            <p class="daftar-deskripsi teks-sedang">Setiap cerita, kritik hangat, dan kesan singgah Anda membantu kami menjaga keasrian serta kenyamanan ruang ini. Bagikan pengalaman secangkir kopi Anda bersama kami.</p>
+            <div class="daftar-poin">
+              <div class="daftar-poin-item">
+                <span class="daftar-poin-ikon material-symbols-outlined ikon-20">volunteer_activism</span>
+                <span class="daftar-poin-teks kecil">Ulasan terpilih berhak mendapatkan voucher kopi gratis mingguan.</span>
+              </div>
+              <div class="daftar-poin-item">
+                <span class="daftar-poin-ikon material-symbols-outlined ikon-20">photo_camera</span>
+                <span class="daftar-poin-teks kecil">Bisa sertakan link tag foto Instagram untuk di-repost ke feed resmi kami.</span>
+              </div>
             </div>
           </div>
-          <div class="grup-input"><label>Catatan & Cerita</label><textarea rows="4" placeholder="Tuliskan kesan, menu favorit, atau momen berharga selama di Ruang Teduh..." required></textarea></div>
-          <p class="teks-kecil teks-redup" style="margin:0.75rem 0;"><span class="material-symbols-outlined" style="font-size:14px;">info</span> Data Anda terenkripsi & dilindungi ijin aksesnya.</p>
-          <button type="submit" class="tombol tombol-utama" style="width:100%;">Kirimkan Ulasan</button>
-        </form>
+        </div>
+        <div class="form-kartu">
+          <form class="form" id="reviewForm" onsubmit="handleReviewSubmit(event)">
+            <div class="form-baris">
+              <div>
+                <label class="form-label label-sedang" for="reviewName">Nama / Panggilan</label>
+                <input class="form-isian" id="reviewName" type="text" placeholder="misal: Raras / Senja" required>
+              </div>
+              <div>
+                <label class="form-label label-sedang" for="reviewHandle">Username Instagram / TikTok</label>
+                <div class="form-bungkus">
+                  <span class="form-awalan">@</span>
+                  <input class="form-isian dengan-awalan" id="reviewHandle" type="text" placeholder="username.kamu">
+                </div>
+              </div>
+            </div>
+            <div>
+              <label class="form-label label-sedang">Seberapa Berkesan Singgah Anda?</label>
+              <div class="bintang-pilih" id="starRatingContainer">
+                <button class="bintang-tombol" type="button" onclick="setRating(1)" aria-label="1 bintang"><span class="material-symbols-outlined ikon-28 ikon-isi">star</span></button><button class="bintang-tombol" type="button" onclick="setRating(2)" aria-label="2 bintang"><span class="material-symbols-outlined ikon-28 ikon-isi">star</span></button><button class="bintang-tombol" type="button" onclick="setRating(3)" aria-label="3 bintang"><span class="material-symbols-outlined ikon-28 ikon-isi">star</span></button><button class="bintang-tombol" type="button" onclick="setRating(4)" aria-label="4 bintang"><span class="material-symbols-outlined ikon-28 ikon-isi">star</span></button><button class="bintang-tombol" type="button" onclick="setRating(5)" aria-label="5 bintang"><span class="material-symbols-outlined ikon-28 ikon-isi">star</span></button>
+                <span class="bintang-keterangan label-sedang" id="ratingCaption">5.0 (Sangat Nyaman &amp; Teduh)</span>
+              </div>
+            </div>
+            <div>
+              <label class="form-label label-sedang" for="reviewMessage">Catatan &amp; Cerita Anda</label>
+              <textarea class="form-isian" id="reviewMessage" rows="3" placeholder="Tuliskan suasana, minuman favorit, atau momen berharga selama di Ruang Teduh..." required></textarea>
+            </div>
+            <div class="form-bawah">
+              <span class="form-catatan teks-kecil"><span class="form-catatan-ikon material-symbols-outlined ikon-16">lock</span> Data Anda terlindungi &amp; ditampilkan secara etis.</span>
+              <button class="tombol tombol-utama tombol-bayangan-kecil tombol-ulasan" type="submit">Kirimkan Ulasan</button>
+            </div>
+            <div class="berhasil-acara teks-kecil" id="formSuccessMessage">Matur nuwun! Cerita Anda telah tersimpan dan akan segera diterbitkan setelah kurasi sederhana.</div>
+          </form>
+        </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section class="bagian-galery-ig">
-      <div class="galery-ig-header">
-        <div><span class="overline">@ Kanal Komunitas</span><h2>#RuangTeduhCafe di Lensa Sahabat</h2></div>
-        <a href="https://instagram.com" class="teks-kecil" style="color:var(--warna-secondary);font-weight:600;">Ikuti @ruangteduh.cafe di Instagram →</a>
+<!-- Komunitas Instagram -->
+<section class="kontainer seksi-padat">
+  <div class="komunitas-kepala">
+    <div>
+      <div class="komunitas-label teks-atas"><span class="material-symbols-outlined ikon-14">photo_camera</span> Kanal Komunitas</div>
+      <h2 class="komunitas-judul judul-sedang">#RuangTeduhCafe di Lensa Sahabat</h2>
+    </div>
+    <a class="komunitas-tautan label-sedang" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+      Ikuti @ruangteduh.cafe di Instagram
+      <span class="material-symbols-outlined ikon-16">arrow_outward</span>
+    </a>
+  </div>
+  <div class="komunitas-grid">
+    <div class="komunitas-foto">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7UAlj8JQQLXRnCfWK1Uz0JFNZshX15dmntPzzRwGpNhSSwrgkm3gfuBeA6sPNIlMEnBN0Kyh1LzD91vqov9QIcqjIkFxo9N4vZF0w0L-LY6VkxW6KFqvMy4QN6cLBNE1pGQiCYiz0JC19NerodCibOsyZitRZH3kLnjKm8_sMOa3kl7SKSnKUL-hb17B8l_uNksB8gQw-CDxAFEoKZkkq7Uerz3VJPJv6QVmu48eZ" alt="A slow afternoon flatlay at Ruang Teduh cafe showing an iced coffee, an open classic paperback novel, and ceramic coaster on a warm teak wood table, subtle sunlight flares, warm organic tone." loading="lazy">
+      <div class="komunitas-lapisan">
+        <span class="komunitas-akun label-kecil">@alunacerita</span>
+        <span class="komunitas-keterangan">Membaca dalam hening</span>
       </div>
-      <div class="grid-galery-ig">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTg6-MlBMATvyB9UdAWA1oJkhdgPsESPN9djts_g3g4hmCJzkYuuVLn1b3Jr_rAdonAU6Cx6gRf9TyUMl-daHcfVsYp996Em5EyhO7ACpYEfZyjxptZOSnKH8RmBZC5ZjTacHFMymWLSnbrBBWpd3SZLXlnZYX0ffentSftkAc2nbHZYoMpEwQzuth9mGvFnoZ7Hyh5yf-pjv7vSzbDe9mwnMmQ1SzXzWuOwWw-x2d" alt="IG 1">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxEalmYW-tIcRIgGXOqQfuMWqLeNUtnbQPVLhKpwYobuVODbtSsUKjdT47G9ot5TQkCE-Os0FsNLuI3uJkUGSMIyUH69JKFfMZFm_wTWZL38wZNenB2FHjIWXe_jJjEADKzAGF4czJ8SlHQ1DPRC5H0OuZ_mxw7W9cPMcZfftTi_jSjgrbrVC09U6Hz6HW2xabj3CiubtMBb5nSZXI4ln4yxd7iVSQVdc2FZ1-cLwQ" alt="IG 2">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLZBVKjc_tzcrf06pTM3tRUKf2E3oxU-3KmhUgFxHyVo94074y_GQZMupyYQGZpMqssWNXTLhwMpJvQ78KIuJc9mRMO7qlDYUfPfhKYaIXs0PDFzfi-HIT8Z-pFaYkUpgKSwGjjbAObvVHNT-oQxYUeD9QtB6MMMxw0Z-mMwT2LdWTKKW1CvY_BLxNyM6w7mvfWHvFEG0eE7xtiVnwg53l3u14zyky47qtYHdqLTvi" alt="IG 3">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCib87qGSJDt7cFGSWLs4hEduBo8UPsT8O20vPwzBfte8sBYqq4gsKq7hMFkSq4UBJuDdn45wzOPLc0wDtx6vT_u8Mzg4HkXtlPZIVQprY-FHojeo33Xrfm4AFSWHjxjxQLAThIG2jQ2MC-fxEy0kyamIFfDzSwsOETpod2_cB3ynwXq-sj0PnqQ39BvOsaMdwm7B0ivqzZgrY16N0Xj8Om-9g9dPeess9hW10KS-52" alt="IG 4">
+    </div>
+    <div class="komunitas-foto">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRWVrJf1e1qfikZCA-pZ7989SDfYZGqwB875HG_gmfw6ewZXuH6uqJ55hpdLSPrlyqvaVE8Au9yVJvFZLYcd24GpDofTgn-u7BY5sfdjbMPoYl81XDKDqmDgBNKmJ4DnL8Di6M7qWXMYDLTZ0Tu4s8OPIYj_7DjcYdMscsPYBX8Ln-aWyJ4e0pwQ6loNwOPFhFs65IFoVdLSCqfRioEaICOM2qr6xXUOiYiEGYbCxV" alt="Barista brewing a pour-over V60 manual brew coffee at a wooden espresso bar in Ruang Teduh cafe, stream of hot water, ceramic server and artisan mugs, soft ambient lighting." loading="lazy">
+      <div class="komunitas-lapisan">
+        <span class="komunitas-akun label-kecil">@ekaspura</span>
+        <span class="komunitas-keterangan">V60 Gayo Anaerob</span>
       </div>
-    </section>
-  </main>
+    </div>
+    <div class="komunitas-foto">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4l6Qa11MsmeIgPAKJlUeHSA1AdObFvK8gaB3GVRdqL9yB6xC39avgUqmuK83U-UVmQ4a5320bhnPRhCebVz7wRb8ye4-jIDRjWY_1oiiDsBEICxPX_LVado7_J9qkjdFuvXQTfioQkE5iG7Ci_PoE4_8iGnY3tlYaTzpxk07I5takxoIfhaJDGHmJ0iv1WzOv-ZRbn_6gS6I3SjgWcrB4_RQ1TOOxU6fCUgnjYXUb" alt="Outdoor garden terrace at Ruang Teduh cafe Yogyakarta with tropical monstera leaves, woven rattan chairs, cozy evening string lights warm glow, relaxed peaceful sanctuary." loading="lazy">
+      <div class="komunitas-lapisan">
+        <span class="komunitas-akun label-kecil">@rarasenja</span>
+        <span class="komunitas-keterangan">Senja di Samirono</span>
+      </div>
+    </div>
+    <div class="komunitas-foto">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC234oIEWBBmQ1vlgU3Y5IaZhPIZwsl5X23XtfTcU74Mg3CmfMdiOyWnFLD1l5DFIH1O3sdqulFanfnuaqVgzUpw3YdU6FD9ITRFOSmelxU2_HMF0jTzrW_mZ3KgzNSl9Z-m23SgQt19vGsTZXoZ7XsHF_IhGFFG-V61RCxjQevURr_XB6Q2-W1YrZqEDkxuZu234rEuGy1w7Mco2wL_jkCUSwCG2NzufGUsC0oVHMv" alt="Two friends sitting comfortably in an earthy tone cafe nook laughing over hot cappuccinos with fine latte art and cinnamon roll pastries on handmade ceramic plate, warm documentary vibe." loading="lazy">
+      <div class="komunitas-lapisan">
+        <span class="komunitas-akun label-kecil">@alicia</span>
+        <span class="komunitas-keterangan">Quality time hangat</span>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <footer class="kaki">
-    <div class="kaki-dalam">
-      <div class="kaki-grid">
-        <div class="kaki-kolom"><span class="kaki-judul">Ruang Teduh</span><p class="kaki-teks">Sebuah suaka hening di sudut Yogyakarta untuk menyesap seduhan kopi artisan nusantara, menyelesaikan karya, dan merayakan perjumpaan hangat tanpa derau.</p><div class="sosial-media"><a href="#" class="tautan-sosial">Instagram</a><a href="#" class="tautan-sosial">WhatsApp</a><a href="#" class="tautan-sosial">TikTok</a></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Kedai & Waktu Singgah</span><p class="kaki-teks">Jl. Anggrek, Samirono, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281</p><div class="info-jam-kaki"><span class="overline">Jam Buka Operasional</span><span class="judul-mini">08:00 – 23:00 WIB</span><span class="teks-kecil">Buka Setiap Hari (Senin – Minggu)</span></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Tautan Cepat</span><div class="tautan-cepat"><a href="home.html">Beranda Utama</a><a href="menu.html">Daftar Menu</a><a href="membership.html">Ruang WFC & Member</a><a href="events.html">Agenda & Workshop</a><a href="ulasan.html">Suara Sahabat</a><a href="#">Reservasi Tempat</a></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Kabar dari Ruang Teduh</span><p class="kaki-teks">Dapatkan warta cupping session mingguan, rekomendasi biji sangrai musiman, dan diskon paket WFC.</p><form class="form-warta" onsubmit="event.preventDefault();"><input type="email" placeholder="Alamat email Anda" class="input-warta" required><button type="submit" class="tombol tombol-utama" style="width:100%;">Langganan Warta</button></form></div>
+</div>
+</main>
+<footer class="footer">
+    <div class="footer-isi">
+      <div class="footer-grid">
+
+        <div class="footer-kolom footer-kolom-merek">
+          <span class="footer-nama judul-sedang">Ruang Teduh</span>
+          <p class="footer-deskripsi teks-sedang">Sebuah suaka hening di sudut Yogyakarta untuk menyesap seduhan kopi artisan nusantara, menyelesaikan karya, dan merayakan perjumpaan hangat tanpa derau.</p>
+          <div class="footer-sosial">
+            <a class="footer-sosial-tautan label-kecil" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a class="footer-sosial-tautan label-kecil" href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="footer-sosial-tautan label-kecil" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-alamat">
+          <span class="footer-judul judul-kartu">Kedai &amp; Waktu Singgah</span>
+          <p class="footer-teks teks-kecil">Jl. Anggrek, Samirono, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281</p>
+          <div class="footer-jam">
+            <span class="footer-jam-label teks-atas">Jam Buka Operasional</span>
+            <span class="footer-jam-waktu judul-kartu">08:00 – 23:00 WIB</span>
+            <span class="footer-teks teks-kecil">Buka Setiap Hari (Senin – Minggu)</span>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-tautan">
+          <span class="footer-judul judul-kartu">Tautan Cepat</span>
+          <div class="footer-daftar-tautan teks-sedang">
+            <a class="footer-tautan" href="index.html">Beranda Utama</a>
+            <a class="footer-tautan" href="menu.html">Daftar Menu</a>
+            <a class="footer-tautan" href="membership.html">Ruang WFC &amp; Member</a>
+            <a class="footer-tautan" href="events.html">Agenda &amp; Workshop</a>
+            <a class="footer-tautan" href="ulasan.html">Suara Sahabat</a>
+            <a class="footer-tautan" href="#">Reservasi Tempat</a>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-berita">
+          <span class="footer-judul judul-kartu">Kabar dari Ruang Teduh</span>
+          <p class="footer-teks teks-kecil">Dapatkan warta cupping session mingguan, rekomendasi biji sangrai musiman, dan diskon paket WFC.</p>
+          <form class="footer-formulir" onsubmit="event.preventDefault();">
+            <input class="footer-isian teks-kecil" type="email" placeholder="Alamat email Anda">
+            <button class="tombol tombol-utama footer-tombol" type="submit">Langganan Warta</button>
+          </form>
+        </div>
+
       </div>
-      <div class="kaki-bawah"><p>© 2024 Ruang Teduh Cafe (Yogyakarta). Hak cipta dilindungi undang-undang.</p><div class="fitur-kaki"><span><span class="material-symbols-outlined" style="font-size:16px;">wifi</span> High-Speed WiFi</span><span><span class="material-symbols-outlined" style="font-size:16px;">power</span> Colokan Tersedia</span></div></div>
+
+      <div class="footer-bawah teks-kecil">
+        <p>© 2024 Ruang Teduh Cafe (Yogyakarta). Hak cipta dilindungi undang-undang.</p>
+        <div class="footer-keunggulan">
+          <span class="footer-keunggulan-item">
+            <span class="material-symbols-outlined ikon-16">wifi</span> High-Speed WiFi
+          </span>
+          <span class="footer-keunggulan-item">
+            <span class="material-symbols-outlined ikon-16">power</span> Colokan Tersedia
+          </span>
+        </div>
+      </div>
     </div>
   </footer>
+<script>
+  function filterReviews(category) {
+    document.querySelectorAll('.review-filter-btn').forEach(btn => btn.classList.remove('aktif'));
+    const activeBtn = document.getElementById('btn-' + category);
+    if (activeBtn) activeBtn.classList.add('aktif');
 
-  <script>
-    function setBintang(n) {
-      document.querySelectorAll('#bintang-form .material-symbols-outlined').forEach((el, i) => {
-        if (i < n) el.classList.add('aktif');
-        else el.classList.remove('aktif');
-      });
-    }
-  </script>
+    document.querySelectorAll('.ulasan-kartu').forEach(card => {
+      const itemCat = card.getAttribute('data-cat') || '';
+      const tampil = category === 'all' || itemCat.includes(category);
+      card.classList.toggle('sembunyi', !tampil);
+    });
+  }
+
+  let currentRating = 5;
+  const ratingLabels = {
+    1: '1.0 (Kurang Memuaskan)',
+    2: '2.0 (Cukup)',
+    3: '3.0 (Bagus)',
+    4: '4.0 (Sangat Nyaman)',
+    5: '5.0 (Sangat Nyaman & Teduh)'
+  };
+
+  function setRating(val) {
+    currentRating = val;
+    document.querySelectorAll('.bintang-tombol span').forEach((star, index) => {
+      star.classList.toggle('ikon-isi', index < val);
+    });
+    document.getElementById('ratingCaption').innerText = ratingLabels[val] || (val + '.0');
+  }
+
+  function esc(teks) {
+    return teks.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function handleReviewSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('reviewForm');
+    const name = document.getElementById('reviewName').value;
+    const handle = document.getElementById('reviewHandle').value || name.toLowerCase().replace(/\s+/g, '');
+    const msg = document.getElementById('reviewMessage').value;
+
+    const successMsg = document.getElementById('formSuccessMessage');
+    successMsg.classList.add('tampil');
+
+    // Tambahkan kartu baru di awal grid
+    const grid = document.getElementById('reviewsGrid');
+    const kartu = document.createElement('div');
+    kartu.className = 'ulasan-kartu baru';
+    kartu.setAttribute('data-cat', 'suasana wfc');
+    kartu.innerHTML = `
+      <div class="ulasan-kartu-kepala">
+        <div class="ulasan-pengulas">
+          <div class="ulasan-avatar judul-kartu avatar-aksen-pucat">${esc(name.charAt(0).toUpperCase())}</div>
+          <div>
+            <span class="ulasan-nama judul-kartu">@${esc(handle.replace('@', ''))}</span>
+            <span class="ulasan-peran teks-atas">Baru Saja Berbagi</span>
+          </div>
+        </div>
+        <div class="ulasan-bintang">
+          ${'<span class="material-symbols-outlined ikon-16 ikon-isi">star</span>'.repeat(currentRating)}
+        </div>
+      </div>
+      <p class="ulasan-teks teks-sedang">&ldquo;${esc(msg)}&rdquo;</p>
+      <span class="ulasan-catatan label-kecil">Kunjungan Hari Ini &bull; Yogyakarta</span>
+    `;
+    grid.insertBefore(kartu, grid.firstChild);
+
+    form.reset();
+    setTimeout(() => successMsg.classList.remove('tampil'), 5000);
+  }
+</script>
 </body>
 </html>

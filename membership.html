@@ -1,146 +1,575 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Membership — Ruang Teduh</title>
+  <title>Membership — Ruang Teduh Cafe</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="kepala">
-    <div class="kepala-dalam">
-      <div class="logo-area">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuDacwYOTFs6bC1JK8k3e0_jRQylczqCTAG6w4rnpbW14CV2ctlEw0Z1VK9berqk79Ntcbg6v01HcPem66A9mhzauqv-FY7tyzmWneZacUWZn0BH2uu1KMVZ1hO9uMGyGfQ1bcq2dwxnVq_vXC70OaL5-9S3OeDYjWNAdnvZazM-s2WKSKz9hA2sQyfTQjJQacMhjkTlwjRtn4T59WJwxp-Gtq3pBB5buIdqeCacbb1Q" alt="Logo Ruang Teduh" class="logo-gambar">
-        <div class="logo-teks"><span class="logo-nama">Ruang Teduh</span><span class="logo-tagline">Kopi & Ruang Temu • Jogja</span></div>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="header-isi">
+      <div class="merek">
+        <img class="merek-logo" src="https://lh3.googleusercontent.com/aida/ALJJyrCuDacwYOTFs6bC1JK8k3e0_jRQylczqCTAG6w4rnpbW14CV2ctlEw0Z1VK9berqk79Ntcbg6v01HcPem66A9mhzauqv-FY7tyzmWneZacUWZn0BH2uu1KMVZ1hO9uMGyGfQ1bcq2dwxnVq_vXC70OaL5-9S3OeDYjWNAdnvZazM-s2WKSKz9hA2sQyfTQjJQacMhjkTlwjRtn4T59WJwxp-Gtq3pBB5buIdqeCacbb1Q" alt="Logo Ruang Teduh Cafe">
+        <div class="merek-teks">
+          <span class="merek-nama judul-kecil">Ruang Teduh</span>
+          <span class="merek-slogan teks-atas">Kopi &amp; Ruang Temu • Jogja</span>
+        </div>
       </div>
-      <nav class="navigasi-utama">
-        <a href="home.html" class="tautan-nav">Home</a>
-        <a href="menu.html" class="tautan-nav">Menu</a>
-        <a href="membership.html" class="tautan-nav aktif">Membership</a>
-        <a href="events.html" class="tautan-nav">Events</a>
-        <a href="ulasan.html" class="tautan-nav">Ulasan</a>
+
+      <nav class="navigasi">
+        <a class="navigasi-tautan" href="index.html">Home</a>
+        <a class="navigasi-tautan" href="menu.html">Menu</a>
+        <a class="navigasi-tautan aktif" href="membership.html" aria-current="page">Membership</a>
+        <a class="navigasi-tautan" href="events.html">Events</a>
+        <a class="navigasi-tautan" href="ulasan.html">Ulasan</a>
       </nav>
-      <div class="area-kanan-kepala">
-        <div class="info-jam"><span class="overline">Buka Setiap Hari</span><span class="label">08:00 – 23:00 WIB</span></div>
-        <a href="#" class="tombol tombol-utama">Pesan Meja / Order</a>
-        <div class="avatar-pengguna"><span class="material-symbols-outlined" style="font-size:18px;">person</span></div>
+
+      <div class="header-aksi">
+        <div class="jam-buka">
+          <span class="jam-buka-label teks-atas">Buka Setiap Hari</span>
+          <span class="jam-buka-waktu label-sedang">08:00 – 23:00 WIB</span>
+        </div>
+        <a class="tombol tombol-utama tombol-sedang tombol-pesan" href="#">Pesan Meja / Order</a>
+        <div class="avatar-pengguna">
+          <span class="material-symbols-outlined ikon-18">person</span>
+        </div>
       </div>
     </div>
   </header>
 
   <main class="utama">
-    <section class="bagian-hero-member">
-      <div class="wadah">
-        <div class="hero-member-grid">
-          <div class="hero-member-kiri">
-            <div class="baris" style="gap:0.5rem;margin-bottom:0.75rem;"><span class="material-symbols-outlined" style="font-size:16px;">workspace_premium</span><span class="overline">Ruang Teduh Family Club</span></div>
-            <h1>Jadilah Bagian dari <em>Ruang Teduh Family</em></h1>
-            <p class="teks-normal">Nikmati keuntungan eksklusif, diskon spesial, dan akses tanpa batas ke ruang teduh favoritmu di Jogja.</p>
-            <a href="#form-member" class="tombol tombol-sekunder tombol-besar">Daftar Gratis Sekarang <span class="material-symbols-outlined" style="font-size:18px;">arrow_downward</span></a>
+    <div class="isi-halaman">
+
+      <!-- ================= 1. BANNER ================= -->
+      <section class="member-hero">
+        <div class="member-hero-pola"></div>
+        <div class="member-hero-isi">
+          <div class="member-hero-grid">
+
+            <div class="member-hero-teks">
+              <div class="lencana-member">
+                <span class="material-symbols-outlined ikon-14">loyalty</span>
+                <span class="teks-atas">Ruang Teduh Family Club</span>
+              </div>
+              <h1 class="member-judul judul-besar">
+                Jadilah Bagian dari <br>
+                <span class="member-judul-sorot">Ruang Teduh Family</span>
+              </h1>
+              <p class="member-deskripsi teks-besar">
+                "Temukan kenyamanan lebih di setiap cangkir." Nikmati suaka produktivitas WFC, diskon transaksi seumur hidup, serta traktiran istimewa di hari ulang tahun Anda.
+              </p>
+              <div class="member-aksi">
+                <a class="tombol tombol-terang tombol-member" href="#daftar-member">
+                  <span>Daftar Gratis Sekarang</span>
+                  <span class="material-symbols-outlined ikon-18">arrow_downward</span>
+                </a>
+                <div class="member-bukti">
+                  <div class="member-bukti-tumpuk">
+                    <span class="member-bukti-bulat bulat-skor">4.9</span>
+                    <span class="member-bukti-bulat bulat-bintang">★</span>
+                  </div>
+                  <span class="member-bukti-teks teks-kecil">Dipercaya oleh 1.400+ Sahabat Jogja</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="member-kartu-kolom">
+              <div class="kartu-member">
+                <div class="kartu-member-cahaya"></div>
+                <div class="kartu-member-atas">
+                  <div class="kartu-member-judul">
+                    <span class="kartu-member-label teks-atas">Privilege Access</span>
+                    <span class="kartu-member-nama judul-kecil">Ruang Teduh</span>
+                  </div>
+                  <div class="kartu-member-chip">
+                    <span class="material-symbols-outlined ikon-20">contactless</span>
+                  </div>
+                </div>
+                <div class="kartu-member-tengah">
+                  <div>
+                    <span class="kartu-member-id-label teks-atas">Member ID</span>
+                    <p class="kartu-member-id label-sedang">RTF • 2024 • 8829</p>
+                  </div>
+                  <div class="kartu-member-qr">
+                    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M0 0h14v14H0zm2 2h10v10H2zm2 2h6v6H4zm18-4h14v14H22zm2 2h10v10H24zm2 2h6v6H26zM0 22h14v14H0zm2 2h10v10H2zm2 2h6v6H4zm18 0h4v4h-4zm6 0h6v4h-6zm-6 6h4v4h-4zm8 0h4v4h-4zm-2 4h4v4h-4z"></path></svg>
+                  </div>
+                </div>
+                <div class="kartu-member-bawah">
+                  <div>
+                    <span class="kartu-member-mini">Nama Anggota</span>
+                    <span class="kartu-member-pemilik judul-kartu">Bagas Wicaksono</span>
+                  </div>
+                  <div class="rata-kanan">
+                    <span class="kartu-member-mini">Tingkat Tier</span>
+                    <span class="kartu-member-tier label-sedang">Kawan Teduh</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
           </div>
-          <div class="kartu-member">
-            <div class="baris-atas"><div><span class="overline">Privilege Access</span><div class="judul-kecil">Ruang Teduh</div></div><div class="ikon-qr"><span class="material-symbols-outlined">qr_code_2</span></div></div>
-            <div><span class="label-nomor">Member ID</span><div class="nomor-member">RTF - 2024 - 8829</div></div>
-            <div class="baris-bawah"><div><span class="label-nomor">Nama Anggota</span><div class="nilai">Bagas Wicaksono</div></div><div><span class="label-nomor">Bergabung</span><div class="nilai">Kemarin</div></div></div>
+        </div>
+      </section>
+
+      <!-- ================= 2. KEUNTUNGAN ================= -->
+      <section class="kontainer seksi-padat">
+        <div class="kepala-tengah">
+          <span class="label-bagian teks-atas">Istimewa &amp; Berkelanjutan</span>
+          <h2 class="kepala-tengah-judul judul-sedang">Keuntungan Eksklusif Anggota</h2>
+          <p class="kepala-tengah-deskripsi teks-sedang">
+            Didesain khusus untuk para pegiat remote work, pencari ketenangan, dan penikmat seduhan manual khas Yogyakarta.
+          </p>
+        </div>
+        <div class="keuntungan-grid">
+
+          <div class="kartu-keuntungan">
+            <div>
+              <div class="ikon-kotak">
+                <span class="material-symbols-outlined ikon-26">percent</span>
+              </div>
+              <h3 class="kartu-keuntungan-judul judul-menengah">Diskon Khusus 10%</h3>
+              <p class="kartu-keuntungan-teks teks-kecil">Berlaku untuk seluruh menu kopi, non-kopi, pastry, hingga makanan berat di setiap transaksi tanpa syarat minimal.</p>
+            </div>
+            <div class="kartu-keuntungan-catatan label-kecil">
+              <span>Otomatis di kasir</span>
+              <span class="material-symbols-outlined ikon-16">check_circle</span>
+            </div>
+          </div>
+
+          <div class="kartu-keuntungan">
+            <div>
+              <div class="ikon-kotak">
+                <span class="material-symbols-outlined ikon-26">redeem</span>
+              </div>
+              <h3 class="kartu-keuntungan-judul judul-menengah">Loyalty Poin &amp; Cashback</h3>
+              <p class="kartu-keuntungan-teks teks-kecil">Kumpulkan poin dari tiap cangkir. Tukarkan 100 poin dengan Flat White, Pour Over Single Origin, atau Croissant mentega.</p>
+            </div>
+            <div class="kartu-keuntungan-catatan label-kecil">
+              <span>1 Poin = Rp 1.000 belanja</span>
+              <span class="material-symbols-outlined ikon-16">stars</span>
+            </div>
+          </div>
+
+          <div class="kartu-keuntungan">
+            <div>
+              <div class="ikon-kotak">
+                <span class="material-symbols-outlined ikon-26">cake</span>
+              </div>
+              <h3 class="kartu-keuntungan-judul judul-menengah">Free Birthday Treat</h3>
+              <p class="kartu-keuntungan-teks teks-kecil">Rayakan hari bahagiamu bersama kami. Nikmati 1 cangkir kopi artisan pilihan dan 1 potong cake artisanal gratis saat berkunjung.</p>
+            </div>
+            <div class="kartu-keuntungan-catatan label-kecil">
+              <span>Berlaku 7 hari sejak Ultah</span>
+              <span class="material-symbols-outlined ikon-16">celebration</span>
+            </div>
+          </div>
+
+          <div class="kartu-keuntungan">
+            <div>
+              <div class="ikon-kotak">
+                <span class="material-symbols-outlined ikon-26">local_cafe</span>
+              </div>
+              <h3 class="kartu-keuntungan-judul judul-menengah">Cupping &amp; Workshop</h3>
+              <p class="kartu-keuntungan-teks teks-kecil">Undangan khusus ke sesi cupping private bulanan dan prioritas reservasi meja hening WFC di lantai 2.</p>
+            </div>
+            <div class="kartu-keuntungan-catatan label-kecil">
+              <span>Akses Komunitas Teduh</span>
+              <span class="material-symbols-outlined ikon-16">groups</span>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="bagian-manfaat wadah">
-      <span class="overline">Istimewa & Berkelanjutan</span>
-      <h2 class="judul-besar">Keuntungan Eksklusif Anggota</h2>
-      <p class="teks-normal">Didesain khusus untuk para pekerja remote, pencari ketenangan, dan penikmat seduhan manusa Yogyakarta.</p>
-      <div class="grid-manfaat">
-        <div class="kartu-manfaat"><div class="ikon-manfaat"><span class="material-symbols-outlined">percent</span></div><h3 class="judul-kartu">Diskon Khusus 10%</h3><p class="teks-kecil">Berlaku untuk semua menu kopi, non-kopi, pastry, hingga camilan favoritmu tanpa terkecuali.</p><div class="ket-manfaat"><span class="material-symbols-outlined" style="font-size:14px;">info</span> Otomatis di kasir</div></div>
-        <div class="kartu-manfaat"><div class="ikon-manfaat"><span class="material-symbols-outlined">loyalty</span></div><h3 class="judul-kartu">Loyalty Poin & Cashback</h3><p class="teks-kecil">Kumpulkan poin dari setiap transaksi. Tukarkan poin dengan free WFC 3 jam atau diskon menu selanjutnya.</p><div class="ket-manfaat"><span class="material-symbols-outlined" style="font-size:14px;">info</span> 1 Poin = Rp 1.000 Belanja</div></div>
-        <div class="kartu-manfaat"><div class="ikon-manfaat"><span class="material-symbols-outlined">cake</span></div><h3 class="judul-kartu">Free Birthday Treat</h3><p class="teks-kecil">Rayakan hari ulang tahunmu dengan satu gelas kopi gratis atau potongan kue pilihan.</p><div class="ket-manfaat"><span class="material-symbols-outlined" style="font-size:14px;">info</span> Berlaku 7 hari sebelum & sesudah</div></div>
-        <div class="kartu-manfaat"><div class="ikon-manfaat"><span class="material-symbols-outlined">school</span></div><h3 class="judul-kartu">Cupping & Workshop</h3><p class="teks-kecil">Undangan eksklusif ke sesi cupping privat bulanan dan workshop manual brewing WFC.</p><div class="ket-manfaat"><span class="material-symbols-outlined" style="font-size:14px;">info</span> Akses untuk komunitas Teduh</div></div>
-      </div>
-    </section>
-
-    <section class="bagian-voucher">
-      <div class="wadah">
-        <div class="baris-antara">
-          <div><span class="overline teks-secondary">Penawaran Langsung Aktif</span><h2 class="judul-besar" style="color:var(--warna-primary);margin-top:0.5rem;">Voucher Eksklusif Member</h2></div>
-          <p class="teks-kecil teks-redup" style="max-width:20rem;">Klaim kupon langsung di sistem kami dengan menunjukkan QR code saat pembayaran.</p>
-        </div>
-        <div class="grid-voucher">
-          <div class="kartu-voucher"><div class="baris-atas"><span class="overline">New Member Only</span><span class="badge-voucher kuning">Kupon Baru</span></div><div class="angka-besar">30%</div><div class="judul-kartu">Diskon Coffee Coupon Pertama</div><p class="teks-kecil">Berlaku untuk pembelian pertama khusus di seluruh menu utama dan non-coffee.</p><div class="baris-kode"><span class="kode-voucher">TEDUHFIRST</span><button class="tombol-salin">Salin</button></div></div>
-          <div class="kartu-voucher"><div class="baris-atas"><span class="overline">Pelajar & Mahasiswa</span><span class="badge-voucher biru">All Semester</span></div><div class="angka-besar">15%</div><div class="judul-kartu">Student & Youth Creative Boost</div><p class="teks-kecil">Dapat digunakan setiap hari untuk semua mahasiswa aktif dan pelajar.</p><div class="baris-kode"><span class="kode-voucher">STUDENTEDUH</span><button class="tombol-salin">Salin</button></div></div>
-          <div class="kartu-voucher"><div class="baris-atas"><span class="overline">Special Celebration</span><span class="badge-voucher merah">Annual</span></div><div class="angka-besar">20%</div><div class="judul-kartu">Birthday Month Promotion</div><p class="teks-kecil">Berlaku sebulan penuh saat bulan ulang tahunmu tiba.</p><div class="baris-kode"><span class="kode-voucher">HBDTEDUH20</span><button class="tombol-salin">Salin</button></div></div>
-        </div>
-
-        <div class="banner-wfc">
-          <div>
-            <span class="overline" style="display:inline-block;padding:0.25rem 0.5rem;background:rgba(255,149,110,0.15);border-radius:var(--radius-full);">Dedicated WFC Sanctuary</span>
-            <h2 class="judul-sedang" style="margin-top:0.75rem;">Bosan Kerja atau Nugas di Rumah? Paket WFC Hemat Cuma Rp 35.000</h2>
-            <p class="teks-normal">Suasana hening dengan alunan instrumental lo-fi, kecepatan wifi 100 Mbps stabil, dan colokan di setiap meja. Sudah termasuk minum dan camilan.</p>
-            <div class="fitur-wfc"><span><span class="material-symbols-outlined" style="font-size:16px;">local_cafe</span> 1 Kopi/Pilihan</span><span><span class="material-symbols-outlined" style="font-size:16px;">bakery_dining</span> 1 Pastry Snack</span><span><span class="material-symbols-outlined" style="font-size:16px;">wifi</span> Unlimited Plug</span></div>
-            <a href="#" class="tombol tombol-sekunder">Pesan Paket WFC Sekarang</a>
+      <!-- ================= 3. VOUCHER ================= -->
+      <section class="voucher">
+        <div class="kontainer">
+          <div class="voucher-kepala">
+            <div>
+              <span class="label-bagian rapat teks-atas">Penawaran Langsung Aktif</span>
+              <h2 class="voucher-kepala-judul judul-sedang">Voucher Eksklusif Member</h2>
+            </div>
+            <p class="voucher-kepala-teks teks-kecil">
+              Klaim kupon langsung di sistem kasir dengan memperlihatkan QR Code akun Family kamu.
+            </p>
           </div>
-          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTg6-MlBMATvyB9UdAWA1oJkhdgPsESPN9djts_g3g4hmCJzkYuuVLn1b3Jr_rAdonAU6Cx6gRf9TyUMl-daHcfVsYp996Em5EyhO7ACpYEfZyjxptZOSnKH8RmBZC5ZjTacHFMymWLSnbrBBWpd3SZLXlnZYX0ffentSftkAc2nbHZYoMpEwQzuth9mGvFnoZ7Hyh5yf-pjv7vSzbDe9mwnMmQ1SzXzWuOwWw-x2d" alt="Paket WFC">
-        </div>
-      </div>
-    </section>
+          <div class="voucher-grid">
 
-    <section class="bagian-form-member wadah" id="form-member">
-      <div class="grid-form-member">
-        <div class="info-form">
-          <span class="overline">100% Gratis Selamanya</span>
-          <h2 class="judul-besar">Formulir Pendaftaran Kawan Teduh</h2>
-          <p class="teks-normal">Daftar hanya dalam 1 menit. Tanpa biaya admin, tanpa kartu fisik yang merepotkan. Cukup tunjukkan nomor profil digital setiap singgah.</p>
-          <ul class="daftar-cek">
-            <li><span class="material-symbols-outlined">check_circle</span> Kupon selamat datang langsung via WhatsApp</li>
-            <li><span class="material-symbols-outlined">check_circle</span> Akses WiFi prioritas dan spot kerja nyaman</li>
-            <li><span class="material-symbols-outlined">check_circle</span> Privilege undangan cupping dan diskon ulang tahun</li>
-          </ul>
-          <div class="kutipan-testimoni"><div class="avatar-inisial">DR</div><div><p class="teks-kecil">"Paket WFC ini benar-benar 10x lipat lebih hemat dan bikin kerja remote makin asik. Tempatnya adem, wifi kencang!"</p><div class="nama">Dinda Salsabila — Freelance Content Writer</div></div></div>
-        </div>
-
-        <form class="kartu-form" onsubmit="event.preventDefault();alert('Pendaftaran berhasil!');">
-          <h3>Isi Data Diri</h3>
-          <div class="grup-input"><label>Nama Lengkap</label><input type="text" placeholder="Contoh: Bagas Wicaksono" required></div>
-          <div class="baris-dua-kolom">
-            <div class="grup-input"><label>Nomor WhatsApp</label><input type="tel" placeholder="0812-XXXX-XXXX" required></div>
-            <div class="grup-input"><label>Tanggal Lahir</label><input type="date" required></div>
+          <div class="kartu-voucher">
+            <div class="voucher-atas">
+              <div class="voucher-jenis">
+                <span class="voucher-jenis-ikon material-symbols-outlined ikon-24">coffee</span>
+                <span class="voucher-jenis-teks teks-atas">New Member Only</span>
+              </div>
+              <span class="voucher-label voucher-label-baru label-kecil">KUPON BARU</span>
+            </div>
+            <div class="voucher-isi">
+              <div class="voucher-nilai">
+                <span class="voucher-angka">50%</span>
+                <span class="voucher-satuan judul-kecil">Discount</span>
+              </div>
+              <p class="voucher-judul judul-kartu">Coffee Coupon Pembelian Pertama</p>
+              <p class="voucher-keterangan teks-kecil">Berlaku untuk semua espresso based &amp; pour over nusantara.</p>
+            </div>
+            <div class="voucher-bawah">
+              <div>
+                <span class="voucher-kode-label">Kode Kupon</span>
+                <span class="voucher-kode judul-kartu">TEDUHFIRST</span>
+              </div>
+              <button class="tombol-salin label-kecil" type="button" onclick="salinKode('TEDUHFIRST')">Salin Kode</button>
+            </div>
           </div>
-          <div class="grup-input"><label>Alamat Email</label><input type="email" placeholder="nama@email.com" required></div>
-          <div class="grup-input"><label>Kebutuhan Utama di Ruang Teduh</label><select><option>Work From Cafe & Belajar Mandiri</option><option>Nongkrong & Temu Kawan</option><option>Cupping / Workshop Kopi</option></select></div>
-          <label class="cek-setuju"><input type="checkbox" required><span>Saya setuju menerima warta/update promo, support kepada yang tidak mengganggu, dan menghubungi via WhatsApp.</span></label>
-          <button type="submit" class="tombol tombol-utama" style="width:100%;padding:0.875rem;">Gabung Member Sekarang — 100% Gratis</button>
-        </form>
-      </div>
-    </section>
 
-    <section class="bagian-faq">
-      <div class="wadah">
-        <div class="teks-tengah"><span class="overline">Pertanyaan Umum</span><h2 class="judul-besar">Seputar Membership Ruang Teduh</h2></div>
-        <div class="grid-faq" style="margin-top:2rem;">
-          <div class="item-faq"><h4>Apakah ada biaya tahunan atau masa kedaluwarsa?</h4><p>Tidak ada biaya tahunan. Keanggotaan berlaku seumur hidup selama akun masih terdaftar di database kami.</p></div>
-          <div class="item-faq"><h4>Bagaimana cara mendapatkan poin loyalty?</h4><p>Poin otomatis ditambahkan setiap transaksi di kasir. Beri tahu nomor WhatsApp saat pembayaran untuk mengumpulkan poin.</p></div>
-          <div class="item-faq"><h4>Apakah kupon 30% bisa digabung promo lain?</h4><p>Kupon 30% New Member berlaku eksklusif dan tidak dapat digabungkan dengan promo paket WFC Hemat.</p></div>
-          <div class="item-faq"><h4>Bagaimana jika ingin reservasi paket WFC berombongan?</h4><p>Untuk grup 5+ orang, silakan hubungi kami via WhatsApp untuk paket khusus dan ketersediaan area privat.</p></div>
+          <div class="kartu-voucher">
+            <div class="voucher-atas">
+              <div class="voucher-jenis">
+                <span class="voucher-jenis-ikon material-symbols-outlined ikon-24">school</span>
+                <span class="voucher-jenis-teks teks-atas">Pelajar &amp; Mahasiswa</span>
+              </div>
+              <span class="voucher-label voucher-label-netral label-kecil">ALL SEMESTER</span>
+            </div>
+            <div class="voucher-isi">
+              <div class="voucher-nilai">
+                <span class="voucher-angka">15%</span>
+                <span class="voucher-satuan judul-kecil">Voucher</span>
+              </div>
+              <p class="voucher-judul judul-kartu">Student &amp; Youth Creative Boost</p>
+              <p class="voucher-keterangan teks-kecil">Tunjukkan KTM saat registrasi di kasir untuk klaim diskon harian.</p>
+            </div>
+            <div class="voucher-bawah">
+              <div>
+                <span class="voucher-kode-label">Kode Kupon</span>
+                <span class="voucher-kode judul-kartu">STUDENTEDUH</span>
+              </div>
+              <button class="tombol-salin label-kecil" type="button" onclick="salinKode('STUDENTEDUH')">Salin Kode</button>
+            </div>
+          </div>
+
+          <div class="kartu-voucher">
+            <div class="voucher-atas">
+              <div class="voucher-jenis">
+                <span class="voucher-jenis-ikon material-symbols-outlined ikon-24">featured_seasonal_and_gifts</span>
+                <span class="voucher-jenis-teks teks-atas">Special Celebration</span>
+              </div>
+              <span class="voucher-label voucher-label-tahunan label-kecil">ANNUAL</span>
+            </div>
+            <div class="voucher-isi">
+              <div class="voucher-nilai">
+                <span class="voucher-angka">20%</span>
+                <span class="voucher-satuan judul-kecil">Gift Treat</span>
+              </div>
+              <p class="voucher-judul judul-kartu">Birthday Month Promotion</p>
+              <p class="voucher-keterangan teks-kecil">Diskon 20% untuk perayaan meja bersama keluarga dan teman.</p>
+            </div>
+            <div class="voucher-bawah">
+              <div>
+                <span class="voucher-kode-label">Kode Kupon</span>
+                <span class="voucher-kode judul-kartu">HBDTEDUH20</span>
+              </div>
+              <button class="tombol-salin label-kecil" type="button" onclick="salinKode('HBDTEDUH20')">Salin Kode</button>
+            </div>
+          </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <!-- ================= 4. PAKET WFC ================= -->
+      <section class="kontainer seksi-padat">
+        <div class="wfc">
+          <div class="wfc-cahaya"></div>
+          <div class="wfc-grid">
+
+            <div class="wfc-teks">
+              <div class="lencana-wfc">
+                <span class="material-symbols-outlined ikon-16">wifi</span>
+                <span class="teks-atas">Dedicated WFC Sanctuary</span>
+              </div>
+              <h2 class="wfc-judul judul-sedang">
+                Bosan Kerja atau Nugas di Rumah? <br>
+                <span class="sorot-pucat">Paket WFC Hemat Cuma Rp 35.000</span>
+              </h2>
+              <p class="wfc-deskripsi teks-sedang">
+                Suasana hening dengan alunan instrumental lo-fi, koneksi serat optik 100 Mbps stabil, dan colokan universal di setiap meja. Sudah termasuk minuman dan camilan pengganjal fokus.
+              </p>
+              <div class="wfc-fitur">
+                <div class="wfc-fitur-item">
+                  <span class="wfc-fitur-ikon material-symbols-outlined">local_cafe</span>
+                  <span class="teks-kecil">1 Kopi Pilihan</span>
+                </div>
+                <div class="wfc-fitur-item">
+                  <span class="wfc-fitur-ikon material-symbols-outlined">bakery_dining</span>
+                  <span class="teks-kecil">1 Pastry Snack</span>
+                </div>
+                <div class="wfc-fitur-item">
+                  <span class="wfc-fitur-ikon material-symbols-outlined">power</span>
+                  <span class="teks-kecil">Unlimited Plug</span>
+                </div>
+              </div>
+              <div class="wfc-aksi">
+                <a class="tombol tombol-terang tombol-wfc" href="#">Pesan Meja WFC Sekarang</a>
+                <span class="wfc-catatan teks-kecil">Tanpa biaya minimum tambahan</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="wfc-foto">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLGdEWZ2nUjr8G7JXAan83p3zQ8s-6cMwF4U551yAgA2CvgWXLHwS_PyBj_qrlbijUoeXBGZHkAVpSzUm6iYVquUQCLZKKN9Uez4yqeoZ39uL1EZZnWysCUTD5biiz1r_Ip-ztGz3TLVWC7Os5ajakDapfADro4gAD-vMmRCOTz5UDM7_gOOCP2wb-Mc01XRhFGhEWfqnNghaLY891OJJHA84uBUDvCmsu5PEaXNgJ" alt="Suasana ruang kerja WFC di Ruang Teduh">
+                <div class="wfc-foto-lencana">
+                  <span class="wfc-foto-ikon material-symbols-outlined ikon-18">speed</span>
+                  <span class="label-kecil">WiFi Tested: 104 Mbps Download</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 5. FORMULIR PENDAFTARAN ================= -->
+      <section class="kontainer daftar-bungkus" id="daftar-member">
+        <div class="daftar">
+          <div class="daftar-grid">
+
+            <div class="daftar-kiri">
+              <div class="daftar-info">
+                <span class="label-bagian teks-atas">100% Gratis Selamanya</span>
+                <h2 class="daftar-judul judul-sedang">Formulir Pendaftaran Kawan Teduh</h2>
+                <p class="daftar-deskripsi teks-sedang">
+                  Daftar hanya dalam 1 menit. Tanpa biaya admin, tanpa kartu fisik yang merepotkan. Cukup tunjukkan nomor ponsel atau QR digital setiap singgah.
+                </p>
+                <div class="daftar-poin">
+              <div class="daftar-poin-item">
+                <span class="daftar-poin-ikon material-symbols-outlined ikon-20">check_circle</span>
+                <span class="daftar-poin-teks teks-kecil">Kupon selamat datang langsung dikirim via WhatsApp</span>
+              </div>
+              <div class="daftar-poin-item">
+                <span class="daftar-poin-ikon material-symbols-outlined ikon-20">check_circle</span>
+                <span class="daftar-poin-teks teks-kecil">Akses wifi prioritas dan stop kontak reserved</span>
+              </div>
+              <div class="daftar-poin-item">
+                <span class="daftar-poin-ikon material-symbols-outlined ikon-20">check_circle</span>
+                <span class="daftar-poin-teks teks-kecil">Privilege undangan cupping dan diskon ulang tahun</span>
+              </div>
+                </div>
+              </div>
+
+              <div class="testimoni-mini">
+                <div class="testimoni-mini-atas">
+                  <div class="testimoni-mini-avatar">DR</div>
+                  <div>
+                    <h4 class="testimoni-mini-nama judul-kartu">Dinda Rahma</h4>
+                    <span class="testimoni-mini-peran">Product Designer • Member sejak 2023</span>
+                  </div>
+                </div>
+                <p class="testimoni-mini-kutipan teks-kecil">
+                  "Paket WFC dan diskon 10%-nya benar-benar hemat buat yang hampir tiap hari remote work di Samirono. Tempatnya selalu bikin tenang."
+                </p>
+              </div>
+            </div>
+
+            <div class="form-kartu">
+              <form class="form" id="form-pendaftaran" onsubmit="event.preventDefault(); kirimPendaftaran();">
+              <div>
+                <label class="form-label label-sedang" for="namaLengkap">Nama Lengkap</label>
+                <div class="form-bungkus">
+                  <input class="form-isian" id="namaLengkap" type="text" placeholder="Contoh: Bagas Wicaksono" required>
+                  <span class="form-ikon material-symbols-outlined ikon-20">badge</span>
+                </div>
+              </div>
+                <div class="form-baris">
+              <div>
+                <label class="form-label label-sedang" for="whatsapp">Nomor WhatsApp Aktif</label>
+                <div class="form-bungkus">
+                  <input class="form-isian" id="whatsapp" type="tel" placeholder="0812-XXXX-XXXX" required>
+                  <span class="form-ikon material-symbols-outlined ikon-20">chat</span>
+                </div>
+                <span class="form-petunjuk">Untuk pengiriman voucher &amp; QR member</span>
+              </div>
+              <div>
+                <label class="form-label label-sedang" for="tanggalLahir">Tanggal Lahir (Untuk Birthday Treat)</label>
+                <div class="form-bungkus">
+                  <input class="form-isian" id="tanggalLahir" type="date" required>
+                  <span class="form-ikon material-symbols-outlined ikon-20">calendar_today</span>
+                </div>
+                <span class="form-petunjuk">Dapatkan traktiran kopi &amp; cake gratis</span>
+              </div>
+                </div>
+              <div>
+                <label class="form-label label-sedang" for="email">Alamat Email</label>
+                <div class="form-bungkus">
+                  <input class="form-isian" id="email" type="email" placeholder="nama@email.com" required>
+                  <span class="form-ikon material-symbols-outlined ikon-20">mail</span>
+                </div>
+              </div>
+                <div>
+                  <label class="form-label label-sedang" for="kebutuhan">Kebutuhan Utama di Ruang Teduh</label>
+                  <select class="form-isian" id="kebutuhan">
+                    <option value="wfc">Work From Cafe &amp; Belajar Mandiri</option>
+                    <option value="kopi">Menikmati Manual Brew &amp; Cupping Kopi</option>
+                    <option value="rapat">Pertemuan Komunitas &amp; Diskusi Tim</option>
+                    <option value="santai">Nongkrong Santai Sore Hari</option>
+                  </select>
+                </div>
+                <div class="form-setuju">
+                  <input class="form-centang" id="setuju" type="checkbox" required>
+                  <label class="form-setuju-teks teks-kecil" for="setuju">
+                    Saya setuju untuk menerima warta promo spesial, kupon potongan harga, serta undangan cupping melalui WhatsApp dari Ruang Teduh Cafe.
+                  </label>
+                </div>
+                <button class="tombol tombol-utama tombol-kirim" id="tombol-kirim" type="submit">
+                  <span class="material-symbols-outlined ikon-20">how_to_reg</span>
+                  <span>Gabung Member Sekarang — 100% Gratis</span>
+                </button>
+              </form>
+
+              <div class="notifikasi-sukses" id="notifikasi-sukses">
+                <span class="notifikasi-sukses-ikon material-symbols-outlined ikon-24">verified</span>
+                <div>
+                  <p class="notifikasi-sukses-judul judul-kartu">Selamat Datang di Keluarga Ruang Teduh!</p>
+                  <p class="notifikasi-sukses-teks teks-kecil">
+                    Kartu virtual dan kupon diskon 50% Anda telah disiapkan. Silakan periksa pesan konfirmasi di nomor WhatsApp Anda.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. FAQ ================= -->
+      <section class="kontainer faq-bungkus">
+        <div class="faq-kepala">
+          <span class="label-bagian rapat teks-atas">Pertanyaan Umum</span>
+          <h3 class="faq-kepala-judul judul-kecil">Seputar Membership Ruang Teduh</h3>
+        </div>
+        <div class="faq-grid">
+
+          <div class="kartu-faq">
+            <h4 class="kartu-faq-tanya judul-kartu">Apakah ada biaya tahunan atau masa kadaluarsa?</h4>
+            <p class="kartu-faq-jawab teks-kecil">Tidak ada. Membership Ruang Teduh Family berlaku seumur hidup tanpa biaya registrasi maupun biaya perpanjangan tahunan.</p>
+          </div>
+
+          <div class="kartu-faq">
+            <h4 class="kartu-faq-tanya judul-kartu">Bagaimana cara menukarkan poin loyalitas?</h4>
+            <p class="kartu-faq-jawab teks-kecil">Cukup sebutkan nomor WhatsApp Anda saat bertransaksi di kasir. Barista kami akan menginformasikan total poin dan menawarkan opsi penukaran langsung.</p>
+          </div>
+
+          <div class="kartu-faq">
+            <h4 class="kartu-faq-tanya judul-kartu">Apakah kupon 50% bisa digabung promo lain?</h4>
+            <p class="kartu-faq-jawab teks-kecil">Kupon 50% New Member berlaku khusus 1 transaksi minuman pertama dan tidak dapat digabungkan dengan promo paket WFC Hemat.</p>
+          </div>
+
+          <div class="kartu-faq">
+            <h4 class="kartu-faq-tanya judul-kartu">Bagaimana jika ingin reservasi paket WFC rombongan?</h4>
+            <p class="kartu-faq-jawab teks-kecil">Untuk kelompok lebih dari 4 orang, Anda dapat memilih opsi "Pesan Meja / Order" di menu atas untuk booking private meeting nook di lantai dua.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
   </main>
 
-  <footer class="kaki">
-    <div class="kaki-dalam">
-      <div class="kaki-grid">
-        <div class="kaki-kolom"><span class="kaki-judul">Ruang Teduh</span><p class="kaki-teks">Sebuah suaka hening di sudut Yogyakarta untuk menyesap seduhan kopi artisan nusantara, menyelesaikan karya, dan merayakan perjumpaan hangat tanpa derau.</p><div class="sosial-media"><a href="#" class="tautan-sosial">Instagram</a><a href="#" class="tautan-sosial">WhatsApp</a><a href="#" class="tautan-sosial">TikTok</a></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Kedai & Waktu Singgah</span><p class="kaki-teks">Jl. Anggrek, Samirono, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281</p><div class="info-jam-kaki"><span class="overline">Jam Buka Operasional</span><span class="judul-mini">08:00 – 23:00 WIB</span><span class="teks-kecil">Buka Setiap Hari (Senin – Minggu)</span></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Tautan Cepat</span><div class="tautan-cepat"><a href="home.html">Beranda Utama</a><a href="menu.html">Daftar Menu</a><a href="membership.html">Ruang WFC & Member</a><a href="events.html">Agenda & Workshop</a><a href="ulasan.html">Suara Sahabat</a><a href="#">Reservasi Tempat</a></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Kabar dari Ruang Teduh</span><p class="kaki-teks">Dapatkan warta cupping session mingguan, rekomendasi biji sangrai musiman, dan diskon paket WFC.</p><form class="form-warta" onsubmit="event.preventDefault();"><input type="email" placeholder="Alamat email Anda" class="input-warta" required><button type="submit" class="tombol tombol-utama" style="width:100%;">Langganan Warta</button></form></div>
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-isi">
+      <div class="footer-grid">
+
+        <div class="footer-kolom footer-kolom-merek">
+          <span class="footer-nama judul-sedang">Ruang Teduh</span>
+          <p class="footer-deskripsi teks-sedang">Sebuah suaka hening di sudut Yogyakarta untuk menyesap seduhan kopi artisan nusantara, menyelesaikan karya, dan merayakan perjumpaan hangat tanpa derau.</p>
+          <div class="footer-sosial">
+            <a class="footer-sosial-tautan label-kecil" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a class="footer-sosial-tautan label-kecil" href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="footer-sosial-tautan label-kecil" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-alamat">
+          <span class="footer-judul judul-kartu">Kedai &amp; Waktu Singgah</span>
+          <p class="footer-teks teks-kecil">Jl. Anggrek, Samirono, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281</p>
+          <div class="footer-jam">
+            <span class="footer-jam-label teks-atas">Jam Buka Operasional</span>
+            <span class="footer-jam-waktu judul-kartu">08:00 – 23:00 WIB</span>
+            <span class="footer-teks teks-kecil">Buka Setiap Hari (Senin – Minggu)</span>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-tautan">
+          <span class="footer-judul judul-kartu">Tautan Cepat</span>
+          <div class="footer-daftar-tautan teks-sedang">
+            <a class="footer-tautan" href="index.html">Beranda Utama</a>
+            <a class="footer-tautan" href="menu.html">Daftar Menu</a>
+            <a class="footer-tautan" href="membership.html">Ruang WFC &amp; Member</a>
+            <a class="footer-tautan" href="events.html">Agenda &amp; Workshop</a>
+            <a class="footer-tautan" href="ulasan.html">Suara Sahabat</a>
+            <a class="footer-tautan" href="#">Reservasi Tempat</a>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-berita">
+          <span class="footer-judul judul-kartu">Kabar dari Ruang Teduh</span>
+          <p class="footer-teks teks-kecil">Dapatkan warta cupping session mingguan, rekomendasi biji sangrai musiman, dan diskon paket WFC.</p>
+          <form class="footer-formulir" onsubmit="event.preventDefault();">
+            <input class="footer-isian teks-kecil" type="email" placeholder="Alamat email Anda">
+            <button class="tombol tombol-utama footer-tombol" type="submit">Langganan Warta</button>
+          </form>
+        </div>
+
       </div>
-      <div class="kaki-bawah"><p>© 2024 Ruang Teduh Cafe (Yogyakarta). Hak cipta dilindungi undang-undang.</p><div class="fitur-kaki"><span><span class="material-symbols-outlined" style="font-size:16px;">wifi</span> High-Speed WiFi</span><span><span class="material-symbols-outlined" style="font-size:16px;">power</span> Colokan Tersedia</span></div></div>
+
+      <div class="footer-bawah teks-kecil">
+        <p>© 2024 Ruang Teduh Cafe (Yogyakarta). Hak cipta dilindungi undang-undang.</p>
+        <div class="footer-keunggulan">
+          <span class="footer-keunggulan-item">
+            <span class="material-symbols-outlined ikon-16">wifi</span> High-Speed WiFi
+          </span>
+          <span class="footer-keunggulan-item">
+            <span class="material-symbols-outlined ikon-16">power</span> Colokan Tersedia
+          </span>
+        </div>
+      </div>
     </div>
   </footer>
+
+  <script>
+    // Salin kode voucher ke papan klip
+    function salinKode(kode) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(kode);
+      }
+      alert('Kode ' + kode + ' disalin!');
+    }
+
+    // Simulasi pengiriman formulir pendaftaran
+    function kirimPendaftaran() {
+      var tombol = document.getElementById('tombol-kirim');
+      var notifikasi = document.getElementById('notifikasi-sukses');
+      var form = document.getElementById('form-pendaftaran');
+      var isiAwal = '<span class="material-symbols-outlined ikon-20">how_to_reg</span><span>Gabung Member Sekarang — 100% Gratis</span>';
+
+      tombol.disabled = true;
+      tombol.innerHTML = '<span class="material-symbols-outlined ikon-20 ikon-putar">refresh</span><span>Mendaftarkan Data Anda...</span>';
+
+      setTimeout(function () {
+        tombol.innerHTML = '<span class="material-symbols-outlined ikon-20">check</span><span>Berhasil Terdaftar!</span>';
+        notifikasi.classList.add('tampil');
+        form.reset();
+
+        setTimeout(function () {
+          tombol.disabled = false;
+          tombol.innerHTML = isiAwal;
+        }, 4000);
+      }, 1000);
+    }
+  </script>
 </body>
 </html>

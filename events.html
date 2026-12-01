@@ -1,169 +1,557 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Events — Ruang Teduh</title>
+  <title>Events — Ruang Teduh Cafe</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="kepala">
-    <div class="kepala-dalam">
-      <div class="logo-area">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuDacwYOTFs6bC1JK8k3e0_jRQylczqCTAG6w4rnpbW14CV2ctlEw0Z1VK9berqk79Ntcbg6v01HcPem66A9mhzauqv-FY7tyzmWneZacUWZn0BH2uu1KMVZ1hO9uMGyGfQ1bcq2dwxnVq_vXC70OaL5-9S3OeDYjWNAdnvZazM-s2WKSKz9hA2sQyfTQjJQacMhjkTlwjRtn4T59WJwxp-Gtq3pBB5buIdqeCacbb1Q" alt="Logo Ruang Teduh" class="logo-gambar">
-        <div class="logo-teks"><span class="logo-nama">Ruang Teduh</span><span class="logo-tagline">Kopi & Ruang Temu • Jogja</span></div>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="header-isi">
+      <div class="merek">
+        <img class="merek-logo" src="https://lh3.googleusercontent.com/aida/ALJJyrCuDacwYOTFs6bC1JK8k3e0_jRQylczqCTAG6w4rnpbW14CV2ctlEw0Z1VK9berqk79Ntcbg6v01HcPem66A9mhzauqv-FY7tyzmWneZacUWZn0BH2uu1KMVZ1hO9uMGyGfQ1bcq2dwxnVq_vXC70OaL5-9S3OeDYjWNAdnvZazM-s2WKSKz9hA2sQyfTQjJQacMhjkTlwjRtn4T59WJwxp-Gtq3pBB5buIdqeCacbb1Q" alt="Logo Ruang Teduh Cafe">
+        <div class="merek-teks">
+          <span class="merek-nama judul-kecil">Ruang Teduh</span>
+          <span class="merek-slogan teks-atas">Kopi &amp; Ruang Temu • Jogja</span>
+        </div>
       </div>
-      <nav class="navigasi-utama">
-        <a href="home.html" class="tautan-nav">Home</a>
-        <a href="menu.html" class="tautan-nav">Menu</a>
-        <a href="membership.html" class="tautan-nav">Membership</a>
-        <a href="events.html" class="tautan-nav aktif">Events</a>
-        <a href="ulasan.html" class="tautan-nav">Ulasan</a>
+
+      <nav class="navigasi">
+        <a class="navigasi-tautan" href="index.html">Home</a>
+        <a class="navigasi-tautan" href="menu.html">Menu</a>
+        <a class="navigasi-tautan" href="membership.html">Membership</a>
+        <a class="navigasi-tautan aktif" href="events.html" aria-current="page">Events</a>
+        <a class="navigasi-tautan" href="ulasan.html">Ulasan</a>
       </nav>
-      <div class="area-kanan-kepala">
-        <div class="info-jam"><span class="overline">Buka Setiap Hari</span><span class="label">08:00 – 23:00 WIB</span></div>
-        <a href="#" class="tombol tombol-utama">Pesan Meja / Order</a>
-        <div class="avatar-pengguna"><span class="material-symbols-outlined" style="font-size:18px;">person</span></div>
+
+      <div class="header-aksi">
+        <div class="jam-buka">
+          <span class="jam-buka-label teks-atas">Buka Setiap Hari</span>
+          <span class="jam-buka-waktu label-sedang">08:00 – 23:00 WIB</span>
+        </div>
+        <a class="tombol tombol-utama tombol-sedang tombol-pesan" href="#">Pesan Meja / Order</a>
+        <div class="avatar-pengguna">
+          <span class="material-symbols-outlined ikon-18">person</span>
+        </div>
       </div>
     </div>
   </header>
 
   <main class="utama">
-    <div class="hero-events" style="background-image:url('https://lh3.googleusercontent.com/aida-public/AB6AXuBTg6-MlBMATvyB9UdAWA1oJkhdgPsESPN9djts_g3g4hmCJzkYuuVLn1b3Jr_rAdonAU6Cx6gRf9TyUMl-daHcfVsYp996Em5EyhO7ACpYEfZyjxptZOSnKH8RmBZC5ZjTacHFMymWLSnbrBBWpd3SZLXlnZYX0ffentSftkAc2nbHZYoMpEwQzuth9mGvFnoZ7Hyh5yf-pjv7vSzbDe9mwnMmQ1SzXzWuOwWw-x2d');">
-      <div class="konten-hero-events">
-        <span class="overline">Communal • Craft • Slow Living</span>
-        <h1 class="judul-display">More Than Just Coffee</h1>
-        <div class="badge-lokasi-event"><span class="material-symbols-outlined" style="font-size:14px;">calendar_month</span> 4 Agenda Terjadwal Pekan Ini</div>
-      </div>
+    <div class="isi-halaman">
+
+      <!-- ================= 1. BANNER & PENGANTAR ================= -->
+      <section class="kontainer acara-hero">
+        <div class="acara-banner">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-v0mSzrVG8gfifEZVrhCTQJN94svv-xiIz0Auce6hKd1pHdU-thYKd0MZ1RIBLs92UnmXwqfSOSg23mhDpGVITdBlhoTktfprw3PkSo6qRUk3UnLwEfTiW-uWYIJyU03RuxkJd9tTE0oZFaRi0oW5fDtnsTQHArtI9zrX62H1YNkKc7eDaRBJHuyq0S2w5NrugbPDn2r_t4i6DrUPV8iRqzKljB4mtOgsRsiuBX11" alt="Suasana komunitas di Ruang Teduh Cafe">
+          <div class="acara-banner-lapisan"></div>
+
+          <div class="acara-banner-pil">
+            <span class="acara-banner-titik"></span>
+            <span class="teks-atas">Komunitas • Jogja Slow Living</span>
+          </div>
+
+          <div class="acara-banner-bawah">
+            <div class="acara-banner-teks">
+              <span class="acara-banner-label teks-atas">Coffee • Experiences • People</span>
+              <h1 class="acara-banner-judul judul-besar">More Than Just Coffee</h1>
+            </div>
+            <div class="acara-banner-info">
+              <span class="acara-banner-info-ikon material-symbols-outlined ikon-20">calendar_month</span>
+              <span class="label-sedang">4 Agenda Terjadwal Pekan Ini</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="acara-pengantar">
+          <p class="acara-pengantar-teks teks-besar">
+            Bukan hanya tempat sekadar menyesap kopi hangat, tapi juga wadah perjumpaan ide, belajar ketrampilan baru, dan merajut memori berharga bersama kawan sefrekuensi di Yogyakarta.
+          </p>
+          <div class="acara-pengantar-aksi">
+            <a class="tombol tombol-utama tombol-sedang tombol-bayangan-sedang" href="#jadwal-acara">
+              <span>Explore Our Events</span>
+              <span class="material-symbols-outlined ikon-18">arrow_downward</span>
+            </a>
+            <a class="tombol tombol-putih tombol-sedang" href="#reservasi-ruang">
+              <span>Reservasi Ruang Acara</span>
+              <span class="material-symbols-outlined ikon-18">event_seat</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 2. AKTIVITAS REGULER ================= -->
+      <section class="kontainer seksi-aktivitas">
+        <div class="aktivitas-kepala">
+          <div>
+            <span class="label-bagian label-blok teks-atas">Rutinitas Teduh</span>
+            <h2 class="aktivitas-kepala-judul judul-sedang">Aktivitas Reguler Komunitas</h2>
+          </div>
+          <p class="aktivitas-kepala-teks teks-sedang">
+            Program berkala terbuka untuk umum tanpa keharusan keanggotaan profesional. Cukup pesan secangkir minuman dan temukan kursi ternyamanmu.
+          </p>
+        </div>
+        <div class="aktivitas-grid">
+
+          <article class="kartu-aktivitas">
+            <div>
+              <div class="aktivitas-foto">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWkUdSRdlDqe8psUSiNNMyDIV6yTMRNpkETQiJn8wuRAzXdziZLFj44CbW4YypvDL4trp1oLVzfS8NExhjXyXVSheY9k7hPxo-IPXEst43zgGK6S7pIALxqhBMm08QkYCM8RX6Ye3ZOR8eYA6MmnQQPJ3tii5kF7mIN62b-9agNKPf5ct9wSSAQnCHzbY_x3WwMgH00iMy4M3nYv5qMkRF2i4MqIT-5oD3amCnCY2m" alt="Sharing Sessions">
+                <span class="aktivitas-tag aktivitas-tag-gelap label-kecil">Tiap Rabu</span>
+              </div>
+              <div class="aktivitas-kategori">
+                <span class="material-symbols-outlined ikon-18">forum</span>
+                <span class="teks-atas">Koneksi &amp; Ide</span>
+              </div>
+              <h3 class="aktivitas-judul judul-kecil">Sharing Sessions</h3>
+              <p class="aktivitas-teks teks-kecil">Meet new people, share inspiring stories, and make meaningful connections di suasana yang hangat tanpa tekanan formalitas.</p>
+            </div>
+            <div class="aktivitas-bawah">
+              <span class="label-kecil">Free Entry • Beli Minuman</span>
+              <span class="aktivitas-panah material-symbols-outlined ikon-18">arrow_forward</span>
+            </div>
+          </article>
+
+          <article class="kartu-aktivitas">
+            <div>
+              <div class="aktivitas-foto">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBORcx4VCO_g6IMCAsbvdLB2fmObxIu7EOdeRSUhfl5QLOB0Ce0Nz2rIUYvXgkH8ZiOzRDWfV2pyHM0VQ6P9ymxCFmFj07WEUlcaJFKuYdcTTYpoVsSVxIpzs8yLNpRxCu7cQOsQW-R97c4puwZyjV5TWnsyB0dVcPvk_r3R6j5isVBj-rYefocs3md2KaDiz4LWegdXUpZW7H2w39ngT-wWUZwSLFO0WKYvgImxFfz" alt="Coffee Workshop">
+                <span class="aktivitas-tag aktivitas-tag-aksen label-kecil">Hands-on</span>
+              </div>
+              <div class="aktivitas-kategori">
+                <span class="material-symbols-outlined ikon-18">coffee</span>
+                <span class="teks-atas">Sensory &amp; Brew</span>
+              </div>
+              <h3 class="aktivitas-judul judul-kecil">Coffee Workshop</h3>
+              <p class="aktivitas-teks teks-kecil">Belajar bikin kopi langsung dari barista kami and discover minuman favoritmu (Latte Art &amp; Manual Brew basics Nusantara).</p>
+            </div>
+            <div class="aktivitas-bawah">
+              <span class="label-kecil">Termasuk Biji Sangrai 100g</span>
+              <span class="aktivitas-panah material-symbols-outlined ikon-18">arrow_forward</span>
+            </div>
+          </article>
+
+          <article class="kartu-aktivitas">
+            <div>
+              <div class="aktivitas-foto">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaReNwL7nLgnilClfFF1hZx_iUoLETit64E6VvTl-Isz1-J_i22t7hW10xEA1c_1ZwPEdzuqc8VrhosccRmVZu8XXlRiKqfUBZ04zZIp9wxKaTVDOPxrK0LgSuDROx23OtX3VNNjwCDHIK1ZiYNFFsfTk9t7PHO7vMuPSV3uguG8UZ6nPVHGny4XyU5OIEiecpl1ZiOF7VahBei8cIp5bh9taDvoDywvFrmO3uVp-x" alt="Live Music">
+                <span class="aktivitas-tag aktivitas-tag-gelap label-kecil">Jumat Malam</span>
+              </div>
+              <div class="aktivitas-kategori">
+                <span class="material-symbols-outlined ikon-18">music_note</span>
+                <span class="teks-atas">Intimate Vibes</span>
+              </div>
+              <h3 class="aktivitas-judul judul-kecil">Live Music</h3>
+              <p class="aktivitas-teks teks-kecil">Enjoy good music, cozy ambiance, and a relaxing evening with your favorite people ditemani senandung musisi folk independen lokal.</p>
+            </div>
+            <div class="aktivitas-bawah">
+              <span class="label-kecil">Mulai 19:30 WIB</span>
+              <span class="aktivitas-panah material-symbols-outlined ikon-18">arrow_forward</span>
+            </div>
+          </article>
+
+          <article class="kartu-aktivitas">
+            <div>
+              <div class="aktivitas-foto">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxTmczyEtiYRkYvKFPfbaqEQpSkw1i9uuKRbHRFegWDcQgUHB0jBshHmRqhNHZ6Xmw3fqjMDVzC5PEobc1bDYDZA1Ko4rVApdA_TIpOB6341W8NQ2lfCDKgvjfAvUs-i3sgsmmgtcyMlAPAkh5DWM-UhqtwMnEijQp8P_86MSAHBopYtSjnagPyjm3-09EFZAaw7FK2TxSp9O8NQGkkM_a_hIGDFyPjHgdu1T_EWVK" alt="Study Group">
+                <span class="aktivitas-tag aktivitas-tag-netral label-kecil">Quiet Zone</span>
+              </div>
+              <div class="aktivitas-kategori">
+                <span class="material-symbols-outlined ikon-18">laptop_mac</span>
+                <span class="teks-atas">Fokus &amp; Karya</span>
+              </div>
+              <h3 class="aktivitas-judul judul-kecil">Study Group</h3>
+              <p class="aktivitas-teks teks-kecil">Ruang belajar buat kamu yang suka WFC. Meja luas, colokan di tiap kursi, koneksi serat optik 150 Mbps, dan pencahayaan ergonomis.</p>
+            </div>
+            <div class="aktivitas-bawah">
+              <span class="label-kecil">Colokan &amp; Fast WiFi</span>
+              <span class="aktivitas-panah material-symbols-outlined ikon-18">arrow_forward</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= 3. UPCOMING EVENTS ================= -->
+      <section class="jadwal" id="jadwal-acara">
+        <div class="kontainer">
+
+          <div class="kepala-tengah">
+            <span class="label-bagian tebal teks-atas">Agenda Mendatang</span>
+            <h2 class="kepala-tengah-judul judul-besar">Upcoming Events</h2>
+            <p class="kepala-tengah-deskripsi teks-sedang">
+              Pilih waktu singgahmu dan pastikan kursimu terdaftar lebih awal untuk workshop maupun sesi komunitas terbatas.
+            </p>
+            <div class="filter-acara" id="filter-acara">
+              <button class="filter-tombol aktif label-kecil" type="button" data-kategori="semua">Semua Agenda</button>
+              <button class="filter-tombol label-kecil" type="button" data-kategori="workshop">Workshop</button>
+              <button class="filter-tombol label-kecil" type="button" data-kategori="komunitas">Komunitas &amp; Buku</button>
+              <button class="filter-tombol label-kecil" type="button" data-kategori="perayaan">Private Gather</button>
+            </div>
+          </div>
+
+          <div class="acara-grid-besar">
+
+            <article class="kartu-acara kartu-acara-filter" data-jenis="perayaan">
+              <div>
+                <div class="acara-foto">
+                  <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrb5Zs3QCUMT1kVu3dxJnhl7qyN5SbIQiPo_8_bGsoLWJ52RFEUtX1mc6X33gaCP75eGTFK3HMEL2KECbMXP1Dcz7H5q_yioEoHWz_JJdYpQpcrjd9ZgEHgaFE525LkMU5zDoil1MW3kGUfHRHAL7Esgi354wsniKr1rmzYKOdZn2WUAyMHhwundGjzvIJuH96N-JM_4afGiHwKqLWVeVSZdgOqskT9T-vStYxUlA4" alt="Perayaan ulang tahun di Ruang Teduh">
+                  <div class="acara-lencana label-kecil">
+                    <span class="acara-lencana-ikon material-symbols-outlined ikon-16">cake</span>
+                    <span>Private &amp; Intimate Session</span>
+                  </div>
+                </div>
+                <div class="acara-meta label-kecil">
+                  <span class="acara-meta-sorot">
+                    <span class="material-symbols-outlined ikon-16">schedule</span> Reservasi Fleksibel
+                  </span>
+                  <span>•</span>
+                  <span>Kapasitas 10 - 35 Orang</span>
+                </div>
+                <h3 class="acara-judul judul-sedang">Celebrate With Us</h3>
+                <p class="acara-deskripsi teks-sedang">
+                  Rayakan hari spesialmu bersama kami di Ruang Teduh Cafe. Nikmati kejutan manis dari barista kami, dekorasi minimalis berbunga kering, dan buat ulang tahun atau syukuran karya semakin berkesan dengan seduhan kopi favoritmu.
+                </p>
+                <div class="acara-daftar-centang teks-kecil">
+                <div class="acara-centang">
+                  <span class="acara-centang-ikon material-symbols-outlined ikon-16">check_circle</span>
+                  <span>Menu Custom Artisan</span>
+                </div>
+                <div class="acara-centang">
+                  <span class="acara-centang-ikon material-symbols-outlined ikon-16">check_circle</span>
+                  <span>Audio Speaker Dedikasi</span>
+                </div>
+                <div class="acara-centang">
+                  <span class="acara-centang-ikon material-symbols-outlined ikon-16">check_circle</span>
+                  <span>Bebas Biaya Sewa Ruang*</span>
+                </div>
+                <div class="acara-centang">
+                  <span class="acara-centang-ikon material-symbols-outlined ikon-16">check_circle</span>
+                  <span>Pilihan Indoor / Garden</span>
+                </div>
+                </div>
+              </div>
+              <div class="acara-harga">
+                <div>
+                  <span class="acara-harga-label teks-atas">Paket Mulai</span>
+                  <span class="acara-harga-nilai judul-menengah">Rp 65.000 <span class="acara-harga-satuan teks-kecil">/ pax</span></span>
+                </div>
+                <a class="tombol tombol-utama tombol-sedang acara-tombol" href="#reservasi-ruang">Rancang Acaramu</a>
+              </div>
+            </article>
+
+            <article class="kartu-acara kartu-acara-filter" data-jenis="komunitas">
+              <div>
+                <div class="acara-foto">
+                  <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiIvj-X1YsMGClYVHY809ZTEx9-2c79lNyjVJqXQmaFVCR95ighi10pQrq6pLI-Aev0GicTfhupshjFPYxrvxPyVvpEpEIswEtyeFbsY5wG6yw9u_Wjf5x_xw756LoiFft_dVb40ylO2vITVnFE-SubF4cj5YaaIHYB02EjaB7FfZtITymqbT0LXpDN2PmRGXf2SoyzoOpIyWkKqIKObszm0F_SLr1h8U7eZwFy0iu" alt="Klub baca Books and Coffee">
+                  <div class="acara-lencana label-kecil">
+                    <span class="acara-lencana-ikon material-symbols-outlined ikon-16">menu_book</span>
+                    <span>Klub Baca Mingguan</span>
+                  </div>
+                </div>
+                <div class="acara-meta label-kecil">
+                  <span class="acara-meta-sorot">
+                    <span class="material-symbols-outlined ikon-16">calendar_today</span> Sabtu, 18 Mei 2024
+                  </span>
+                  <span>•</span>
+                  <span>15:30 – 18:00 WIB</span>
+                </div>
+                <h3 class="acara-judul judul-sedang">Books and Coffee</h3>
+                <p class="acara-deskripsi teks-sedang">
+                  Nikmati perpaduan antara kopi favorit dan cerita yang menarik. Luangkan waktu untuk membaca senyap selama 45 menit, dilanjutkan dengan diskusi santai bab favorit di beranda semi-terbuka Ruang Teduh Cafe.
+                </p>
+                <div class="acara-topik">
+                  <div>
+                    <span class="acara-topik-label teks-atas">Topik Pekan Ini</span>
+                    <span class="acara-topik-judul judul-kartu">"Seni Memperlambat Hidup di Era Serba Bergegas"</span>
+                  </div>
+                  <span class="acara-sisa label-kecil">Sisa 6 Kursi</span>
+                </div>
+              </div>
+              <div class="acara-harga">
+                <div>
+                  <span class="acara-harga-label teks-atas">Kontribusi Acara</span>
+                  <span class="acara-harga-nilai judul-menengah">Rp 35.000 <span class="acara-harga-satuan teks-kecil">(Termasuk Manual Brew)</span></span>
+                </div>
+                <button class="tombol tombol-utama tombol-sedang acara-tombol" type="button" onclick="daftarAcara('Books &amp; Coffee Club')">Daftar Diskusi</button>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="acara-grid-kecil">
+
+          <article class="kartu-acara-mini kartu-acara-filter" data-jenis="komunitas">
+            <div class="kartu-acara-mini-foto">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOk14Kt4Pu1TE9dcuTdkET92IM1fMZ0p81MPAGSWa9TDJpH3pecKbzLFZdMWMExn4ulv8mrmvkmsUD1wsxCGkQb9fpBpNkxHVKjFIDfQIZ-euB8a5sq7LxMw_gQn8jNADa1K8WhXkX273WqjItEvmArX8eU65aY-VtdoiRIKQE8JoOSTN37majwh2tnSabZ3htbCLaYgxhFE6lYBEp5q6Bz3lZ1p3zMwTBb1aXklg-" alt="Pertunjukan musik akustik">
+            </div>
+            <div class="kartu-acara-mini-isi">
+              <div class="kartu-acara-mini-waktu label-kecil">
+                <span class="material-symbols-outlined ikon-16">nightlife</span>
+                <span>Jumat, 24 Mei 2024 • 19:30 WIB</span>
+              </div>
+              <h4 class="kartu-acara-mini-judul judul-kecil">Sunset Acoustic Chill</h4>
+              <p class="kartu-acara-mini-teks teks-kecil">Pertunjukan musik santai bernuansa folk akustik oleh solois lokal Jogja, mengiringi obrolan hangat akhir pekan tanpa kebisingan berlebih.</p>
+              <div class="kartu-acara-mini-bawah">
+                <span class="kartu-acara-mini-harga label-kecil">Free HTM • Min. 1 Order</span>
+                <button class="tautan-aksi label-kecil" type="button" onclick="daftarAcara('Sunset Acoustic Chill')">
+                  Reservasi Meja <span class="material-symbols-outlined ikon-14">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="kartu-acara-mini kartu-acara-filter" data-jenis="workshop">
+            <div class="kartu-acara-mini-foto">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBItttpBhO6RCD32N7hDN3jutu2IC2rrSJg8ULszRPh7WBqjL0XDbyC1THdzLY34EIn0gR4nR8RiAmMiYUnTH78ZG4UQY6bfRUYiq6dZYDsoOpfZd2mB_GtT3RqtKii0-voixwhKoUdeRjsaPcfkFbH3CfxCX654_hJTYTjQUexTZQdg7vJKvhx-4g8GoE-JTmRXSSQmjO2blA7fa54g7bU7-BfE5IyVQwVpQjE9B31" alt="Sesi cupping kopi">
+            </div>
+            <div class="kartu-acara-mini-isi">
+              <div class="kartu-acara-mini-waktu label-kecil">
+                <span class="material-symbols-outlined ikon-16">local_cafe</span>
+                <span>Minggu, 26 Mei 2024 • 09:00 WIB</span>
+              </div>
+              <h4 class="kartu-acara-mini-judul judul-kecil">Cupping &amp; Flavor Wheel</h4>
+              <p class="kartu-acara-mini-teks teks-kecil">Pelajari identifikasi notes buah, bunga, dan cokelat pada 5 origin kopi Indonesia bersama Q-Grader tamu kami.</p>
+              <div class="kartu-acara-mini-bawah">
+                <span class="kartu-acara-mini-harga label-kecil">Rp 85.000 / peserta</span>
+                <button class="tautan-aksi label-kecil" type="button" onclick="daftarAcara('Cupping &amp; Flavor Wheel')">
+                  Daftar Slot <span class="material-symbols-outlined ikon-14">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ================= 4. RESERVASI RUANG ACARA ================= -->
+      <section class="kontainer seksi-padat" id="reservasi-ruang">
+        <div class="reservasi">
+          <div class="reservasi-cahaya"></div>
+          <div class="reservasi-grid">
+
+            <div class="reservasi-kiri">
+              <div>
+                <div class="reservasi-lencana label-kecil">
+                  <span class="material-symbols-outlined ikon-16">groups</span>
+                  <span>Inisiatif Bersama</span>
+                </div>
+                <h2 class="reservasi-judul judul-besar">Punya Rencana Acara Sendiri?</h2>
+                <p class="reservasi-deskripsi teks-sedang">
+                  Ingin mengadakan lokakarya kreatif, arisan intim, peluncuran buku, atau sesi presentasi tim di ruang teduh Yogyakarta? Event Coordinator kami siap membantu menyusun tata ruang dan paket konsumsi sesuai kebutuhanmu.
+                </p>
+                <div class="reservasi-fasilitas teks-kecil">
+            <div class="reservasi-fasilitas-item">
+              <span class="reservasi-fasilitas-ikon material-symbols-outlined ikon-18">mic</span>
+              <span>Sound system mini + 2 wireless mic tersedia</span>
+            </div>
+            <div class="reservasi-fasilitas-item">
+              <span class="reservasi-fasilitas-ikon material-symbols-outlined ikon-18">tv</span>
+              <span>Smart Projector Full HD &amp; Screen portable</span>
+            </div>
+            <div class="reservasi-fasilitas-item">
+              <span class="reservasi-fasilitas-ikon material-symbols-outlined ikon-18">table_bar</span>
+              <span>Konfigurasi meja fleksibel (Classroom, U-Shape, Roundtable)</span>
+            </div>
+            <div class="reservasi-fasilitas-item">
+              <span class="reservasi-fasilitas-ikon material-symbols-outlined ikon-18">wifi</span>
+              <span>Akses WiFi terpisah untuk kelancaran streaming</span>
+            </div>
+                </div>
+              </div>
+
+              <div class="reservasi-kontak">
+                <div>
+                  <span class="reservasi-kontak-label teks-atas">Kontak Cepat Koordinator</span>
+                  <span class="reservasi-kontak-nomor judul-kartu">+62 812-3456-7890 (Risa)</span>
+                </div>
+                <a class="tombol-wa label-kecil" href="https://wa.me/" target="_blank" rel="noopener noreferrer">
+                  <span>Chat WA</span>
+                  <span class="material-symbols-outlined ikon-16">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="form-acara">
+              <div class="form-acara-kepala">
+                <h3 class="form-acara-judul judul-kecil">Formulir Pengajuan Space Acara</h3>
+                <p class="form-acara-teks teks-kecil">
+                  Isi perkiraan rencana acaramu. Kami akan menghubungi dalam 1x24 jam untuk konfirmasi ketersediaan slot.
+                </p>
+              </div>
+
+              <form class="form-acara-isi" id="form-ruang-acara" onsubmit="kirimRencana(event)">
+                <div class="form-acara-baris dua">
+              <div class="bidang-acara">
+                <label class="label-kecil" for="namaPenyelenggara">Nama Penyelenggara / Komunitas</label>
+                <input class="isian-acara" id="namaPenyelenggara" type="text" placeholder="Contoh: Komunitas Menulis Jogja" required>
+              </div>
+              <div class="bidang-acara">
+                <label class="label-kecil" for="teleponPenyelenggara">Nomor WhatsApp Aktif</label>
+                <input class="isian-acara" id="teleponPenyelenggara" type="tel" placeholder="08xxxxxxxxxx" required>
+              </div>
+                </div>
+                <div class="form-acara-baris tiga">
+              <div class="bidang-acara">
+                <label class="label-kecil" for="tipeAcara">Tipe Acara</label>
+                <select class="isian-acara" id="tipeAcara">
+                  <option value="workshop">Workshop &amp; Kelas</option>
+                  <option value="gathering">Private Gathering / Ulang Tahun</option>
+                  <option value="bookclub">Klub Buku / Bedah Buku</option>
+                  <option value="meeting">Team Meeting / WFC Kelompok</option>
+                  <option value="lainnya">Lainnya</option>
+                </select>
+              </div>
+              <div class="bidang-acara">
+                <label class="label-kecil" for="tanggalAcara">Pilihan Tanggal</label>
+                <input class="isian-acara" id="tanggalAcara" type="date" required>
+              </div>
+              <div class="bidang-acara">
+                <label class="label-kecil" for="jumlahPeserta">Perkiraan Peserta</label>
+                <select class="isian-acara" id="jumlahPeserta">
+                  <option value="5-10">5 - 10 Orang</option>
+                  <option value="11-20">11 - 20 Orang</option>
+                  <option value="21-35">21 - 35 Orang (Satu Area Penuh)</option>
+                </select>
+              </div>
+                </div>
+                <div class="bidang-acara">
+                  <label class="label-kecil" for="catatanAcara">Kebutuhan Khusus / Catatan Tambahan</label>
+                  <textarea class="isian-acara" id="catatanAcara" rows="3" placeholder="Contoh: Butuh proyektor, ingin paket pastry + manual brew untuk 15 orang."></textarea>
+                </div>
+                <div class="form-acara-bawah">
+                  <p class="form-acara-catatan teks-kecil">Tanpa uang muka sebelum konfirmasi tanggal disetujui.</p>
+                  <button class="tombol tombol-utama tombol-kirim-acara" type="submit">
+                    <span>Kirimkan Rencana</span>
+                    <span class="material-symbols-outlined ikon-18">send</span>
+                  </button>
+                </div>
+              </form>
+
+              <div class="berhasil-acara teks-kecil" id="berhasil-acara">
+                <span class="berhasil-acara-judul">Rencana acara Anda berhasil terkirim!</span>
+                Event Coordinator kami akan segera menghubungi nomor WhatsApp Anda untuk finalisasi detail.
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
     </div>
-
-    <section class="bagian-desc-events">
-      <p class="teks-besar">Bukan hanya tempat sekadar menyesap kopi hangat, tapi juga wadah perkumpulan ide, belajar keterampilan baru, dan merajut memori bersama. Lewat ruang komunitas di Yogyakarta.</p>
-      <div class="aksi-event">
-        <button class="tombol tombol-utama">Explore Our Events <span class="material-symbols-outlined" style="font-size:16px;">arrow_forward</span></button>
-        <button class="tombol tombol-outline">Reservasi Ruang Acara</button>
-      </div>
-    </section>
-
-    <section class="bagian-komunitas wadah">
-      <div class="header-komunitas">
-        <div><span class="overline teks-secondary">Rutinitas Teduh</span><h2 class="judul-besar" style="color:var(--warna-primary);margin-top:0.5rem;">Aktivitas Reguler Komunitas</h2></div>
-        <p class="teks-kecil teks-redup" style="max-width:20rem;">Program belajar terbuka untuk semua tanpa keahlian keunggulan profesional. Cukup bawa energi minum dan temukan kuri temanmu.</p>
-      </div>
-      <div class="grid-komunitas">
-        <div class="kartu-komunitas"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTg6-MlBMATvyB9UdAWA1oJkhdgPsESPN9djts_g3g4hmCJzkYuuVLn1b3Jr_rAdonAU6Cx6gRf9TyUMl-daHcfVsYp996Em5EyhO7ACpYEfZyjxptZOSnKH8RmBZC5ZjTacHFMymWLSnbrBBWpd3SZLXlnZYX0ffentSftkAc2nbHZYoMpEwQzuth9mGvFnoZ7Hyh5yf-pjv7vSzbDe9mwnMmQ1SzXzWuOwWw-x2d" alt="Sharing Session"><span class="badge-komunitas">Tiap Rabu</span><div class="isi-komunitas"><h3>Sharing Sessions</h3><p>Monthly meetups, sharing stories, and making meaningful connections at a cozy space to restore your mood.</p><div class="meta-komunitas"><span>Free Entry • Bila Minuman</span><span class="material-symbols-outlined" style="font-size:14px;">arrow_forward</span></div></div></div>
-        <div class="kartu-komunitas"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxEalmYW-tIcRIgGXOqQfuMWqLeNUtnbQPVLhKpwYobuVODbtSsUKjdT47G9ot5TQkCE-Os0FsNLuI3uJkUGSMIyUH69JKFfMZFm_wTWZL38wZNenB2FHjIWXe_jJjEADKzAGF4czJ8SlHQ1DPRC5H0OuZ_mxw7W9cPMcZfftTi_jSjgrbrVC09U6Hz6HW2xabj3CiubtMBb5nSZXI4ln4yxd7iVSQVdc2FZ1-cLwQ" alt="Coffee Workshop"><span class="badge-komunitas">Tiap Jumat</span><div class="isi-komunitas"><h3>Coffee Workshop</h3><p>Belajar teknik seduh manual brewing bareng barista dan diskusikan minuman favoritmu (Latte Art & Manual Brew Basics).</p><div class="meta-komunitas"><span>Termasuk Biji Senilai 100g</span><span class="material-symbols-outlined" style="font-size:14px;">arrow_forward</span></div></div></div>
-        <div class="kartu-komunitas"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxEalmYW-tIcRIgGXOqQfuMWqLeNUtnbQPVLhKpwYobuVODbtSsUKjdT47G9ot5TQkCE-Os0FsNLuI3uJkUGSMIyUH69JKFfMZFm_wTWZL38wZNenB2FHjIWXe_jJjEADKzAGF4czJ8SlHQ1DPRC5H0OuZ_mxw7W9cPMcZfftTi_jSjgrbrVC09U6Hz6HW2xabj3CiubtMBb5nSZXI4ln4yxd7iVSQVdc2FZ1-cLwQ" alt="Live Music"><span class="badge-komunitas">Tiap Sabtu</span><div class="isi-komunitas"><h3>Live Music</h3><p>Enjoy good music, cozy ambience, and relaxing evening with your favorite people. Dengan setup acoustic intimate.</p><div class="meta-komunitas"><span>Pukul 19:30 WIB</span><span class="material-symbols-outlined" style="font-size:14px;">arrow_forward</span></div></div></div>
-        <div class="kartu-komunitas"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTg6-MlBMATvyB9UdAWA1oJkhdgPsESPN9djts_g3g4hmCJzkYuuVLn1b3Jr_rAdonAU6Cx6gRf9TyUMl-daHcfVsYp996Em5EyhO7ACpYEfZyjxptZOSnKH8RmBZC5ZjTacHFMymWLSnbrBBWpd3SZLXlnZYX0ffentSftkAc2nbHZYoMpEwQzuth9mGvFnoZ7Hyh5yf-pjv7vSzbDe9mwnMmQ1SzXzWuOwWw-x2d" alt="Study Group"><span class="badge-komunitas">Tiap Senin</span><div class="isi-komunitas"><h3>Study Group</h3><p>Buang kebingungan belajar bareng via WFC. Mexicans, kolaborasi tiap buku, kuota colokan listrik 100 Mbps, dan papan write board besar.</p><div class="meta-komunitas"><span>Colokan & Fast WiFi</span><span class="material-symbols-outlined" style="font-size:14px;">arrow_forward</span></div></div></div>
-      </div>
-    </section>
-
-    <section class="bagian-agenda">
-      <div class="wadah">
-        <div class="header-agenda">
-          <span class="overline">Agenda Mendatang</span>
-          <h2 class="judul-besar">Upcoming Events</h2>
-          <p class="teks-normal teks-redup" style="max-width:36rem;margin:0.5rem auto 0;">Pilih waktu singgahmu dan pastikan kuota tersedia saat workshop maupun sesi komunitas terbatas.</p>
-          <div class="filter-agenda">
-            <button class="pil-agenda aktif">Semua Agenda</button>
-            <button class="pil-agenda">Workshop</button>
-            <button class="pil-agenda">Komunitas & Buku</button>
-            <button class="pil-agenda">Private Gather</button>
-          </div>
-        </div>
-        <div class="grid-agenda">
-          <div class="kartu-agenda">
-            <div class="gambar-agenda"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTg6-MlBMATvyB9UdAWA1oJkhdgPsESPN9djts_g3g4hmCJzkYuuVLn1b3Jr_rAdonAU6Cx6gRf9TyUMl-daHcfVsYp996Em5EyhO7ACpYEfZyjxptZOSnKH8RmBZC5ZjTacHFMymWLSnbrBBWpd3SZLXlnZYX0ffentSftkAc2nbHZYoMpEwQzuth9mGvFnoZ7Hyh5yf-pjv7vSzbDe9mwnMmQ1SzXzWuOwWw-x2d" alt="Private & Intimate"><span class="badge-agenda">Private & Intimate Session</span></div>
-            <div class="isi-agenda">
-              <div class="meta-agenda"><span class="material-symbols-outlined">schedule</span> Sabtu, 24 Feb 2024 • 16:00 – 18:00 WIB</div>
-              <h3>Celebrate With Us</h3>
-              <p>Rayakan hari spesialmu bersama kami di Ruang Teduh Cafe. Nikmati momen penuh kehangatan, diskusi intim, dengan dekorasi bunga dan cahaya lilin yang hangat.</p>
-              <div class="list-fasilitas"><span>Meja Komunal Estetik</span><span>Akses Outdoor Deck</span><span>Private Hidden Garden</span></div>
-              <div class="footer-agenda"><div><span class="label-harga">Paket Harga</span><span class="harga-agenda">Rp 65.000 / pax</span></div><a href="#" class="tombol-daftar">Reservasi Sekarang</a></div>
-            </div>
-          </div>
-          <div class="kartu-agenda">
-            <div class="gambar-agenda"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxEalmYW-tIcRIgGXOqQfuMWqLeNUtnbQPVLhKpwYobuVODbtSsUKjdT47G9ot5TQkCE-Os0FsNLuI3uJkUGSMIyUH69JKFfMZFm_wTWZL38wZNenB2FHjIWXe_jJjEADKzAGF4czJ8SlHQ1DPRC5H0OuZ_mxw7W9cPMcZfftTi_jSjgrbrVC09U6Hz6HW2xabj3CiubtMBb5nSZXI4ln4yxd7iVSQVdc2FZ1-cLwQ" alt="Books & Coffee"><span class="badge-agenda">Klub Buku Mingguan</span></div>
-            <div class="isi-agenda">
-              <div class="meta-agenda"><span class="material-symbols-outlined">schedule</span> Sabtu, 24 Feb 2024 • 10:30 – 13:00 WIB</div>
-              <h3>Books and Coffee</h3>
-              <p>Nikmati perpaduan antara kopi favorit dan cerita yang menarik. Lupakan waktu untuk membaca tanpa harus cemas 45 menit. Dipandu oleh Teddy dari Ruang Teduh.</p>
-              <div class="list-fasilitas"><span>Free Flow Coffee</span><span>Buku Pilihan</span><span>Goodie Bag</span></div>
-              <div class="footer-agenda"><div><span class="label-harga">Kontribusi Acara</span><span class="harga-agenda">Rp 35.000</span></div><a href="#" class="tombol-daftar">Daftar Sekarang</a></div>
-            </div>
-          </div>
-          <div class="kartu-agenda">
-            <div class="gambar-agenda"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTg6-MlBMATvyB9UdAWA1oJkhdgPsESPN9djts_g3g4hmCJzkYuuVLn1b3Jr_rAdonAU6Cx6gRf9TyUMl-daHcfVsYp996Em5EyhO7ACpYEfZyjxptZOSnKH8RmBZC5ZjTacHFMymWLSnbrBBWpd3SZLXlnZYX0ffentSftkAc2nbHZYoMpEwQzuth9mGvFnoZ7Hyh5yf-pjv7vSzbDe9mwnMmQ1SzXzWuOwWw-x2d" alt="Sunset Acoustic"><span class="badge-agenda">Live Music</span></div>
-            <div class="isi-agenda">
-              <div class="meta-agenda"><span class="material-symbols-outlined">schedule</span> Jumat, 24 Mei 2024 • 19:30 WIB</div>
-              <h3>Sunset Acoustic Chill</h3>
-              <p>Menikmati melodi akustik yang melankolis sambil menikmati senja di beranda belakang. Membawa suasana tenang untuk bersantai bersama kawan.</p>
-              <div class="list-fasilitas"><span>Free Entry</span><span>Min. 1 Order</span></div>
-              <div class="footer-agenda"><div><span class="label-harga">Tiket</span><span class="harga-agenda">Gratis</span></div><a href="#" class="tombol-daftar">Reservasi Meja →</a></div>
-            </div>
-          </div>
-          <div class="kartu-agenda">
-            <div class="gambar-agenda"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxEalmYW-tIcRIgGXOqQfuMWqLeNUtnbQPVLhKpwYobuVODbtSsUKjdT47G9ot5TQkCE-Os0FsNLuI3uJkUGSMIyUH69JKFfMZFm_wTWZL38wZNenB2FHjIWXe_jJjEADKzAGF4czJ8SlHQ1DPRC5H0OuZ_mxw7W9cPMcZfftTi_jSjgrbrVC09U6Hz6HW2xabj3CiubtMBb5nSZXI4ln4yxd7iVSQVdc2FZ1-cLwQ" alt="Cupping Class"><span class="badge-agenda">Workshop</span></div>
-            <div class="isi-agenda">
-              <div class="meta-agenda"><span class="material-symbols-outlined">schedule</span> Minggu, 24 Mei 2024 • 09:00 WIB</div>
-              <h3>Cupping & Flavor Wheel</h3>
-              <p>Belajar identifikasi rasa kopi ala barista. Melatih sensorik dan mengenal aneka profil rasa bareng Q-Grader bersertifikat.</p>
-              <div class="list-fasilitas"><span>Sertifikat</span><span>Coffee Beans 100g</span></div>
-              <div class="footer-agenda"><div><span class="label-harga">Tiket</span><span class="harga-agenda">Rp 85.000 / peserta</span></div><a href="#" class="tombol-daftar">Daftar Slot →</a></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="bagian-sewa">
-      <div class="kotak-sewa">
-        <div class="info-sewa">
-          <span class="overline">Jadilah Bagian Kami</span>
-          <h2>Punya Rencana Acara Sendiri?</h2>
-          <p class="teks-normal">Ingin mengadakan lokakarya, sesi foto, pertemuan buku, atau perayaan kecilmu di sini? Event Coordinator kami siap membantu semua ritme dan acara Anda.</p>
-          <div class="fitur-sewa">
-            <span><span class="material-symbols-outlined">groups</span> Sound System + 2 wireless mic tersedia</span>
-            <span><span class="material-symbols-outlined">cast</span> Smart Projector & HDMI / Screen port</span>
-            <span><span class="material-symbols-outlined">chair</span> Konfigurasi meja fleksibel (Classroom, U-Shape, Roundtable)</span>
-            <span><span class="material-symbols-outlined">wifi</span> Akses WiFi penuh di seluruh ruangan</span>
-          </div>
-          <a href="#" class="tombol tombol-sekunder">Chat WA →</a>
-        </div>
-        <form class="form-sewa" onsubmit="event.preventDefault();alert('Permintaan terkirim!');">
-          <h3>Formulir Pengajuan Space Acara</h3>
-          <div class="baris-dua-kolom">
-            <div class="grup-input"><label>Nama</label><input type="text" placeholder="Contoh: Dinda Salsabila" required></div>
-            <div class="grup-input"><label>Nomor WhatsApp</label><input type="tel" placeholder="0812-XXXX" required></div>
-          </div>
-          <div class="grup-input"><label>Alamat Email</label><input type="email" placeholder="nama@email.com" required></div>
-          <div class="baris-dua-kolom">
-            <div class="grup-input"><label>Tipe Acara</label><select><option>Workshop & Kelas</option><option>Private Gathering</option><option>Ulang Tahun</option><option>Lainnya</option></select></div>
-            <div class="grup-input"><label>Jumlah Peserta</label><select><option>5 - 10 Orang</option><option>11 - 20 Orang</option><option>21+ Orang</option></select></div>
-          </div>
-          <div class="grup-input"><label>Tanggal Rencana</label><input type="date" required></div>
-          <div class="grup-input"><label>Kebutuhan & Catatan</label><textarea rows="3" placeholder="Contoh: Butuh proyektor, inginkan paket pastry & minum untuk 15 orang."></textarea></div>
-          <button type="submit" class="tombol tombol-utama" style="width:100%;">Kirimkan Permintaan</button>
-        </form>
-      </div>
-    </section>
   </main>
 
-  <footer class="kaki">
-    <div class="kaki-dalam">
-      <div class="kaki-grid">
-        <div class="kaki-kolom"><span class="kaki-judul">Ruang Teduh</span><p class="kaki-teks">Sebuah suaka hening di sudut Yogyakarta untuk menyesap seduhan kopi artisan nusantara, menyelesaikan karya, dan merayakan perjumpaan hangat tanpa derau.</p><div class="sosial-media"><a href="#" class="tautan-sosial">Instagram</a><a href="#" class="tautan-sosial">WhatsApp</a><a href="#" class="tautan-sosial">TikTok</a></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Kedai & Waktu Singgah</span><p class="kaki-teks">Jl. Anggrek, Samirono, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281</p><div class="info-jam-kaki"><span class="overline">Jam Buka Operasional</span><span class="judul-mini">08:00 – 23:00 WIB</span><span class="teks-kecil">Buka Setiap Hari (Senin – Minggu)</span></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Tautan Cepat</span><div class="tautan-cepat"><a href="home.html">Beranda Utama</a><a href="menu.html">Daftar Menu</a><a href="membership.html">Ruang WFC & Member</a><a href="events.html">Agenda & Workshop</a><a href="ulasan.html">Suara Sahabat</a><a href="#">Reservasi Tempat</a></div></div>
-        <div class="kaki-kolom"><span class="kaki-subjudul">Kabar dari Ruang Teduh</span><p class="kaki-teks">Dapatkan warta cupping session mingguan, rekomendasi biji sangrai musiman, dan diskon paket WFC.</p><form class="form-warta" onsubmit="event.preventDefault();"><input type="email" placeholder="Alamat email Anda" class="input-warta" required><button type="submit" class="tombol tombol-utama" style="width:100%;">Langganan Warta</button></form></div>
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-isi">
+      <div class="footer-grid">
+
+        <div class="footer-kolom footer-kolom-merek">
+          <span class="footer-nama judul-sedang">Ruang Teduh</span>
+          <p class="footer-deskripsi teks-sedang">Sebuah suaka hening di sudut Yogyakarta untuk menyesap seduhan kopi artisan nusantara, menyelesaikan karya, dan merayakan perjumpaan hangat tanpa derau.</p>
+          <div class="footer-sosial">
+            <a class="footer-sosial-tautan label-kecil" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a class="footer-sosial-tautan label-kecil" href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="footer-sosial-tautan label-kecil" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-alamat">
+          <span class="footer-judul judul-kartu">Kedai &amp; Waktu Singgah</span>
+          <p class="footer-teks teks-kecil">Jl. Anggrek, Samirono, Caturtunggal, Kec. Depok, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55281</p>
+          <div class="footer-jam">
+            <span class="footer-jam-label teks-atas">Jam Buka Operasional</span>
+            <span class="footer-jam-waktu judul-kartu">08:00 – 23:00 WIB</span>
+            <span class="footer-teks teks-kecil">Buka Setiap Hari (Senin – Minggu)</span>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-tautan">
+          <span class="footer-judul judul-kartu">Tautan Cepat</span>
+          <div class="footer-daftar-tautan teks-sedang">
+            <a class="footer-tautan" href="index.html">Beranda Utama</a>
+            <a class="footer-tautan" href="menu.html">Daftar Menu</a>
+            <a class="footer-tautan" href="membership.html">Ruang WFC &amp; Member</a>
+            <a class="footer-tautan" href="events.html">Agenda &amp; Workshop</a>
+            <a class="footer-tautan" href="ulasan.html">Suara Sahabat</a>
+            <a class="footer-tautan" href="#">Reservasi Tempat</a>
+          </div>
+        </div>
+
+        <div class="footer-kolom footer-kolom-berita">
+          <span class="footer-judul judul-kartu">Kabar dari Ruang Teduh</span>
+          <p class="footer-teks teks-kecil">Dapatkan warta cupping session mingguan, rekomendasi biji sangrai musiman, dan diskon paket WFC.</p>
+          <form class="footer-formulir" onsubmit="event.preventDefault();">
+            <input class="footer-isian teks-kecil" type="email" placeholder="Alamat email Anda">
+            <button class="tombol tombol-utama footer-tombol" type="submit">Langganan Warta</button>
+          </form>
+        </div>
+
       </div>
-      <div class="kaki-bawah"><p>© 2024 Ruang Teduh Cafe (Yogyakarta). Hak cipta dilindungi undang-undang.</p><div class="fitur-kaki"><span><span class="material-symbols-outlined" style="font-size:16px;">wifi</span> High-Speed WiFi</span><span><span class="material-symbols-outlined" style="font-size:16px;">power</span> Colokan Tersedia</span></div></div>
+
+      <div class="footer-bawah teks-kecil">
+        <p>© 2024 Ruang Teduh Cafe (Yogyakarta). Hak cipta dilindungi undang-undang.</p>
+        <div class="footer-keunggulan">
+          <span class="footer-keunggulan-item">
+            <span class="material-symbols-outlined ikon-16">wifi</span> High-Speed WiFi
+          </span>
+          <span class="footer-keunggulan-item">
+            <span class="material-symbols-outlined ikon-16">power</span> Colokan Tersedia
+          </span>
+        </div>
+      </div>
     </div>
   </footer>
+
+  <script>
+    // Filter agenda berdasarkan kategori
+    var tombolFilter = document.querySelectorAll('#filter-acara .filter-tombol');
+    var kartuAcara = document.querySelectorAll('.kartu-acara-filter');
+
+    tombolFilter.forEach(function (tombol) {
+      tombol.addEventListener('click', function () {
+        tombolFilter.forEach(function (t) { t.classList.remove('aktif'); });
+        tombol.classList.add('aktif');
+
+        var kategori = tombol.getAttribute('data-kategori');
+        kartuAcara.forEach(function (kartu) {
+          var cocok = kategori === 'semua' || kartu.getAttribute('data-jenis') === kategori;
+          kartu.classList.toggle('sembunyi', !cocok);
+        });
+      });
+    });
+
+    // Pendaftaran cepat: isi catatan formulir lalu gulir ke formulir
+    function daftarAcara(namaAcara) {
+      var catatan = document.getElementById('catatanAcara');
+      if (catatan) {
+        catatan.value = 'Saya berminat mendaftar untuk agenda: ' + namaAcara + '.';
+      }
+      document.getElementById('reservasi-ruang').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Kirim formulir pengajuan ruang acara
+    function kirimRencana(e) {
+      e.preventDefault();
+      var form = document.getElementById('form-ruang-acara');
+      var berhasil = document.getElementById('berhasil-acara');
+
+      form.classList.add('redup');
+      setTimeout(function () {
+        form.classList.add('sembunyi');
+        berhasil.classList.add('tampil');
+      }, 400);
+    }
+  </script>
 </body>
 </html>
+
